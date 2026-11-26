@@ -1,0 +1,83 @@
+# Builds the Box Box Android app (APK) and attaches it to the "Android app" release.
+# Only needed when the Android shell changes (icon, name, permissions) - normal app
+# updates go through the web app and do not need a new APK.
+name: Build Android app
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['capacitor.config.json', 'android-res/**', 'package.json', '.github/workflows/android.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: android-actions/setup-android@v3
+
+      - name: Point the app at this repository's web address
+        run: |
+          OWNER="${GITHUB_REPOSITORY_OWNER,,}"
+          REPO="${GITHUB_REPOSITORY#*/}"
+          sed -i "s#https://GITHUB_USER.github.io/boxbox/#https://${OWNER}.github.io/${REPO}/#" capacitor.config.json
+          cat capacitor.config.json
+
+      - name: Create the Android project
+        run: |
+          npm install
+          npx cap add android
+          # camera access for the Scan button
+          sed -i 's#</manifest>#    <uses-permission android:name="android.permission.CAMERA" />\n</manifest>#' android/app/src/main/AndroidManifest.xml
+          # Box Box icons
+          cp -r android-res/* android/app/src/main/res/
+          printf '<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">#D4111B</color>\n</resources>\n' > android/app/src/main/res/values/ic_launcher_background.xml
+          npx cap sync android
+
+      - name: Build
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon
+
+      - name: Sign
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KEYSTORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          IN=android/app/build/outputs/apk/release/app-release-unsigned.apk
+          "$BT/zipalign" -f -p 4 "$IN" aligned.apk
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > boxbox.keystore
+            "$BT/apksigner" sign --ks boxbox.keystore --ks-key-alias boxbox --ks-pass env:KEYSTORE_PASS --key-pass env:KEYSTORE_PASS --out BoxBox.apk aligned.apk
+          else
+            echo "::warning::No signing key secret set - signing with a throwaway debug key. Set ANDROID_KEYSTORE_B64 so future updates install over this one."
+            keytool -genkeypair -keystore debug.keystore -alias boxbox -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Box Box"
+            "$BT/apksigner" sign --ks debug.keystore --ks-key-alias boxbox --ks-pass pass:android --key-pass pass:android --out BoxBox.apk aligned.apk
+          fi
+          "$BT/apksigner" verify BoxBox.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BoxBox-apk
+          path: BoxBox.apk
+
+      - name: Publish to the "Android app" release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-latest
+          name: Box Box for Android
+          body: |
+            Download **BoxBox.apk** below on your Android phone and open it to install.
+            Android will ask once to allow installs from your browser or Files app.
+            App updates arrive automatically; you only need a new APK when this release changes.
+          files: BoxBox.apk
+          make_latest: true

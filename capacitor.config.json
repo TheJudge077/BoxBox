@@ -1,0 +1,12 @@
+{
+  "appId": "app.boxbox.cards",
+  "appName": "Box Box",
+  "webDir": "www",
+  "server": {
+    "url": "https://GITHUB_USER.github.io/boxbox/",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

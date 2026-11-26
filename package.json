@@ -1,0 +1,14 @@
+{
+  "name": "boxbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Box Box: F1 trading card collection tracker (web app + Android wrapper)",
+  "scripts": {
+    "serve": "npx --yes http-server www -p 8080 -c-1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}
