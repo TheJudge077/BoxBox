@@ -1,4 +1,4 @@
-# Box Box
+# Formation Lap
 
 Track your F1 trading card collection: binders, checklists with empty sleeves, values, price checks and scan-to-identify. Works offline. Your cards are stored on your phone.
 
@@ -10,7 +10,7 @@ Track your F1 trading card collection: binders, checklists with empty sleeves, v
 | `capacitor.config.json` | Android app settings: name, ID, and the web address the app loads |
 | `android-res/` | Android launcher icons |
 | `.github/workflows/pages.yml` | Publishes `www/` to GitHub Pages on every push to `main` |
-| `.github/workflows/android.yml` | Builds the Android app (APK) and attaches it to the **Box Box for Android** release |
+| `.github/workflows/android.yml` | Builds the Android app (APK) and attaches it to the **Formation Lap for Android** release |
 | `scripts/make_icons.py` | Regenerates the icons |
 
 ## How updates work
@@ -30,7 +30,7 @@ The Android app is a thin shell that opens `https://<owner>.github.io/boxbox/` a
 
    Keep the same key for good: Android only installs an update over the old app when both are signed with the same key.
 4. Run **Actions → Build Android app → Run workflow**.
-5. On the phone, open the repository's **Releases → Box Box for Android**, download `BoxBox.apk`, and install it.
+5. On the phone, open the repository's **Releases → Box Box for Android**, download `FormationLap.apk`, and install it.
 
 ## Moving cards from the old version
 

@@ -1,4 +1,4 @@
-# Builds the Box Box Android app (APK) and attaches it to the "Android app" release.
+# Builds the Formation Lap Android app (APK) and attaches it to the "Android app" release.
 # Only needed when the Android shell changes (icon, name, permissions) - normal app
 # updates go through the web app and do not need a new APK.
 name: Build Android app
@@ -40,7 +40,7 @@ jobs:
           npx cap add android
           # camera access for the Scan button
           sed -i 's#</manifest>#    <uses-permission android:name="android.permission.CAMERA" />\n</manifest>#' android/app/src/main/AndroidManifest.xml
-          # Box Box icons
+          # Formation Lap icons
           cp -r android-res/* android/app/src/main/res/
           printf '<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">#D4111B</color>\n</resources>\n' > android/app/src/main/res/values/ic_launcher_background.xml
           npx cap sync android
@@ -61,27 +61,27 @@ jobs:
           "$BT/zipalign" -f -p 4 "$IN" aligned.apk
           if [ -n "$KEYSTORE_B64" ]; then
             echo "$KEYSTORE_B64" | base64 -d > boxbox.keystore
-            "$BT/apksigner" sign --ks boxbox.keystore --ks-key-alias boxbox --ks-pass env:KEYSTORE_PASS --key-pass env:KEYSTORE_PASS --out BoxBox.apk aligned.apk
+            "$BT/apksigner" sign --ks boxbox.keystore --ks-key-alias boxbox --ks-pass env:KEYSTORE_PASS --key-pass env:KEYSTORE_PASS --out FormationLap.apk aligned.apk
           else
             echo "::warning::No signing key secret set - signing with a throwaway debug key. Set ANDROID_KEYSTORE_B64 so future updates install over this one."
             keytool -genkeypair -keystore debug.keystore -alias boxbox -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Box Box"
-            "$BT/apksigner" sign --ks debug.keystore --ks-key-alias boxbox --ks-pass pass:android --key-pass pass:android --out BoxBox.apk aligned.apk
+            "$BT/apksigner" sign --ks debug.keystore --ks-key-alias boxbox --ks-pass pass:android --key-pass pass:android --out FormationLap.apk aligned.apk
           fi
-          "$BT/apksigner" verify BoxBox.apk
+          "$BT/apksigner" verify FormationLap.apk
 
       - uses: actions/upload-artifact@v4
         with:
-          name: BoxBox-apk
-          path: BoxBox.apk
+          name: FormationLap-apk
+          path: FormationLap.apk
 
       - name: Publish to the "Android app" release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: android-latest
-          name: Box Box for Android
+          name: Formation Lap for Android
           body: |
-            Download **BoxBox.apk** below on your Android phone and open it to install.
+            Download **FormationLap.apk** below on your Android phone and open it to install.
             Android will ask once to allow installs from your browser or Files app.
             App updates arrive automatically; you only need a new APK when this release changes.
-          files: BoxBox.apk
+          files: FormationLap.apk
           make_latest: true

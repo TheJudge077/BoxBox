@@ -1,6 +1,6 @@
 {
   "appId": "app.boxbox.cards",
-  "appName": "Box Box",
+  "appName": "Formation Lap",
   "webDir": "www",
   "server": {
     "url": "https://GITHUB_USER.github.io/boxbox/",

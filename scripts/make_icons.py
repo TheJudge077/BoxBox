@@ -1,4 +1,4 @@
-# Generates the Box Box icon set (PWA + Android launcher) with Pillow.
+# Generates the Formation Lap icon set (PWA + Android launcher) with Pillow.
 import os, sys
 from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,7 +18,7 @@ def art(size, pad=0.0, bg=RED):
     f = ImageFont.truetype(FONT, int(S * (0.46 - pad * 0.6)))
     try: f.set_variation_by_name('Bold')
     except Exception: pass
-    t = 'BB'
+    t = 'FL'
     bb = d.textbbox((0, 0), t, font=f)
     tw, th = bb[2] - bb[0], bb[3] - bb[1]
     x = (S - tw) // 2 - bb[0]; y = int(S * 0.40) - th // 2 - bb[1]
