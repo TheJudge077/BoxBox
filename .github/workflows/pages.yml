@@ -1,6 +1,7 @@
 # Publishes the app (www/) to GitHub Pages on every push to main.
 # The Android app loads from this address, so a push here updates everyone's app.
 name: Publish web app
+# Pages source must be set to "GitHub Actions" in Settings > Pages.
 on:
   push:
     branches: [main]
