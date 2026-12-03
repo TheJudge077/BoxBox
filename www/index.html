@@ -105,6 +105,21 @@ main{max-width:1240px;margin:0 auto;padding:18px max(4vw,16px) 80px}
 .sleeve .wtag{position:absolute;top:6px;right:6px;background:var(--acc);color:#fff;font-size:11px;font-weight:600;padding:2px 6px;border-radius:3px}
 .clctl{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.clctl:empty{display:none}.clsel{display:flex;flex-direction:column;gap:4px;margin:0;flex:1 1 220px;color:var(--mute);font-size:13px}.clsel .sel{width:100%}
 .sleeve b.long{font-size:clamp(12px,2.6vw,18px);white-space:nowrap;overflow:hidden;text-overflow:clip}
+.nextrace{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:14px;width:100%;margin:0 0 16px;padding:10px 14px;border-radius:10px;background:var(--ink);color:var(--bg);cursor:pointer;position:relative;overflow:hidden}
+.nextrace:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.nextrace::after{content:"";position:absolute;right:-20px;top:0;bottom:0;width:90px;background:repeating-linear-gradient(115deg,var(--acc) 0 10px,transparent 10px 20px);opacity:.9}
+.nextrace .cd{font:700 26px/1 "Titillium Web",sans-serif;font-variant-numeric:tabular-nums;min-width:52px;text-align:center}
+.nextrace .cd small{display:block;font:500 11px "Inter Tight",sans-serif;opacity:.7;margin-top:2px}
+.nextrace .nm{flex:1;min-width:0;position:relative;z-index:1;padding-right:70px}
+.nextrace .nm b{display:block;font:700 17px/1.2 "Titillium Web",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nextrace .nm span{font-size:13px;opacity:.75}
+.nextrace.live{background:var(--acc)}.nextrace.live::after{background:repeating-linear-gradient(115deg,#fff 0 10px,transparent 10px 20px);opacity:.5}
+.race{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.race .rn{font:700 13px "Titillium Web",sans-serif;color:var(--mute);width:28px;text-align:right}
+.race .ri{flex:1;min-width:0}.race .ri b{display:block;font-weight:600}.race .ri span{font-size:13px;color:var(--mute)}
+.race.past{opacity:.45}.race.next{background:linear-gradient(90deg,color-mix(in srgb,var(--acc) 12%,transparent),transparent);border-radius:8px;padding-left:6px}
+.spr{font:700 10px "Inter Tight",sans-serif;background:var(--acc);color:#fff;border-radius:3px;padding:2px 5px;margin-left:6px;vertical-align:2px}
+.race a.btn{color:var(--ink);display:inline-flex;align-items:center;text-decoration:none;min-height:38px;padding:0 12px;font-size:14px;white-space:nowrap}
 .hint{font-size:13px;color:var(--acc);margin:6px 0 0;min-height:1em}
 @media(max-width:600px){.sleeve{padding:6px}.sleeve span{font-size:10px}.sleeve em{display:none}.subhead{font-size:18px}}
 .scanimg{width:120px;aspect-ratio:5/7;object-fit:cover;border-radius:6px;float:right;margin:0 0 10px 14px;box-shadow:0 8px 18px -10px rgba(0,0,0,.6)}
@@ -188,6 +203,7 @@ textarea.in{min-height:90px;resize:vertical}
   <div class="modes" id="modes" role="group" aria-label="View"><button data-m="cards" class="on">My Cards</button><button data-m="check">Checklists</button></div>
 </header>
 <main>
+  <button class="nextrace" id="nextRace" aria-label="Race calendar"></button>
   <section class="tower" id="tower" aria-label="Collection stats"></section>
   <nav class="tabs" id="tabs" aria-label="Binders"></nav>
   <div class="clctl" id="clctl"></div>
@@ -216,7 +232,9 @@ const money=n=>{try{return new Intl.NumberFormat('en-ZA',{style:'currency',curre
 const RAR=['Base','Insert','Parallel','Numbered','1 of 1','Autograph','Relic'];
 const rk=r=>String(r||'Base').replace(/\s/g,'');
 let state={cols:[],items:[]},cur='all',filter='all',query='',sort='checklist',db=null,persist=false,fromItem=null,pending=null,draftImg=null;
-const APP_VERSION='1.3.0';
+const APP_VERSION='1.4.0';
+// Race calendar: end of 2026 season + 2027 (F1/FIA calendar, announced Sept 2026)
+const RACES=[["2026", "Abu Dhabi Grand Prix", "Yas Marina", "2026-12-04", "2026-12-06", 0], ["2027", "Bahrain Grand Prix", "Sakhir", "2027-03-12", "2027-03-14", 1], ["2027", "Saudi Arabian Grand Prix", "Jeddah", "2027-03-19", "2027-03-21", 0], ["2027", "Australian Grand Prix", "Melbourne", "2027-04-02", "2027-04-04", 1], ["2027", "Japanese Grand Prix", "Suzuka", "2027-04-09", "2027-04-11", 1], ["2027", "Chinese Grand Prix", "Shanghai", "2027-04-16", "2027-04-18", 0], ["2027", "Miami Grand Prix", "Miami", "2027-04-30", "2027-05-02", 0], ["2027", "Canadian Grand Prix", "Montreal", "2027-05-21", "2027-05-23", 1], ["2027", "Monaco Grand Prix", "Monte Carlo", "2027-06-04", "2027-06-06", 1], ["2027", "Portuguese Grand Prix", "Portimão", "2027-06-18", "2027-06-20", 0], ["2027", "British Grand Prix", "Silverstone", "2027-07-02", "2027-07-04", 1], ["2027", "Austrian Grand Prix", "Spielberg", "2027-07-09", "2027-07-11", 0], ["2027", "Belgian Grand Prix", "Spa-Francorchamps", "2027-07-23", "2027-07-25", 0], ["2027", "Hungarian Grand Prix", "Budapest", "2027-07-30", "2027-08-01", 0], ["2027", "Italian Grand Prix", "Monza", "2027-09-03", "2027-09-05", 1], ["2027", "Spanish Grand Prix", "Madrid", "2027-09-10", "2027-09-12", 0], ["2027", "Azerbaijan Grand Prix", "Baku", "2027-09-24", "2027-09-26", 0], ["2027", "Turkish Grand Prix", "Istanbul", "2027-10-01", "2027-10-03", 0], ["2027", "Singapore Grand Prix", "Marina Bay", "2027-10-08", "2027-10-10", 0], ["2027", "United States Grand Prix", "Austin", "2027-10-22", "2027-10-24", 0], ["2027", "Mexico City Grand Prix", "Mexico City", "2027-10-29", "2027-10-31", 0], ["2027", "São Paulo Grand Prix", "Interlagos", "2027-11-05", "2027-11-07", 1], ["2027", "Las Vegas Grand Prix", "Las Vegas", "2027-11-18", "2027-11-20", 0], ["2027", "Qatar Grand Prix", "Lusail", "2027-12-03", "2027-12-05", 1], ["2027", "Abu Dhabi Grand Prix", "Yas Marina", "2027-12-10", "2027-12-12", 1]];
 // The installed app runs from GitHub Pages; inside Claude the page is sandboxed (no downloads, no outside downloads for the text reader)
 const STANDALONE=/github\.io$/.test(location.hostname)||['localhost','127.0.0.1'].includes(location.hostname);
 const KEY='f1cards';
@@ -279,6 +297,7 @@ function cardHTML(i,big){
   return `<div class="${foil?'foil':''} ${big?'big':''}">${body}</div>`;
 }
 function render(){
+  renderNextRace();
   document.querySelectorAll('#modes button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));
   $('#sort').style.display=mode==='check'?'none':'';
   const sb=document.querySelectorAll('#seg button');sb[1].textContent=mode==='check'?'Have':'Owned';sb[2].textContent=mode==='check'?'Need':'Wishlist';
@@ -333,6 +352,28 @@ function renderCL(){
   }
   $('#grid').innerHTML=html||`<div class="empty" style="grid-column:1/-1"><h2>${filter==='owned'?'None yet':'Nothing matches'}</h2><p>${filter==='owned'?'Cards you add from here show up in this view.':'Try another search.'}</p></div>`;
   $('#note').textContent=`${s.label} · ${sc.name}${P?' · '+P.n:''}: ${tot} cards. Checklist from ${s.src}.${P&&P.only?' This parallel only exists for some cards, so only those are shown.':''} A card counts when its set, season, card number and parallel match.`;
+}
+
+/* ---------- race calendar ---------- */
+const dParse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const dFmt=(s,o)=>dParse(s).toLocaleDateString('en-GB',o||{day:'numeric',month:'short'});
+const rangeFmt=(a,b)=>{const A=dParse(a),B=dParse(b);return A.getMonth()===B.getMonth()?`${A.getDate()}–${dFmt(b)}`:`${dFmt(a)} – ${dFmt(b)}`};
+function raceState(){const now=new Date();now.setHours(0,0,0,0);const i=RACES.findIndex(r=>dParse(r[4])>=now);return{now,i}}
+function gcalLink(r){const nx=dParse(r[4]);nx.setDate(nx.getDate()+1);const f=d=>d.toISOString?`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`:'';
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('F1 '+r[1]+(r[5]?' (Sprint weekend)':''))+'&dates='+f(dParse(r[3]))+'/'+f(nx)+'&details='+encodeURIComponent('Race weekend at '+r[2]+'. Added from Formation Lap.')+'&location='+encodeURIComponent(r[2])}
+function renderNextRace(){
+  const el=$('#nextRace'),{now,i}=raceState();
+  if(i<0){el.innerHTML='<span class="nm"><b>Season over</b><span>Tap to see the calendar</span></span>';return}
+  const r=RACES[i],start=dParse(r[3]),end=dParse(r[4]),days=Math.round((start-now)/864e5),live=now>=start&&now<=end;
+  el.classList.toggle('live',live);
+  el.innerHTML=`<span class="cd">${live?'LIVE':days}<small>${live?'this weekend':days===1?'day':'days'}</small></span><span class="nm"><b>${esc(r[1])}${r[5]?'<span class="spr">SPRINT</span>':''}</b><span>${live?'Race weekend now · ':'Next race · '}${rangeFmt(r[3],r[4])} ${r[3].slice(0,4)} · ${esc(r[2])}</span></span>`;
+}
+function racesSheet(){
+  const {i}=raceState();let y='',rows='';let rnd=0;
+  RACES.forEach((r,n)=>{if(r[0]!==y){y=r[0];rnd=0;rows+=`<h3 style="font-size:24px;margin:18px 0 4px">${y==='2026'?'2026 season finale':y+' season'}</h3>`}rnd++;
+    const cls=n<i||i<0?'past':n===i?'next':'';
+    rows+=`<div class="race ${cls}"><span class="rn">${r[0]==='2027'?rnd:''}</span><div class="ri"><b>${esc(r[1])}${r[5]?'<span class="spr">SPRINT</span>':''}</b><span>${rangeFmt(r[3],r[4])} · ${esc(r[2])}</span></div>${cls==='past'?'':`<a class="btn" href="${gcalLink(r)}" target="_blank" rel="noopener">+ Calendar</a>`}</div>`});
+  open(`<h2>Race calendar</h2><p style="color:var(--mute);margin:4px 0 0">Tap <b>+ Calendar</b> to add a race weekend to Google Calendar, where you can set your own reminder. Dates are the Friday–Sunday race weekends; session times aren't listed here.</p>${rows}<p class="note">Dates from the official 2027 calendar announced by Formula 1 and the FIA; they can still change.</p>`);
 }
 
 /* ---------- sheets ---------- */
@@ -433,6 +474,7 @@ $('#grid').onclick=e=>{const b=e.target.closest('[data-i],[data-slot]');if(!b)re
   edit(null,{set:s.set,season:s.season,no:c.no,driver:c.name.replace(/ RC$/,''),team:c.team||'',parallel:P?P.n:'',serial:P&&P.run?(P.run==='1/1'?'1/1':P.run):'',rarity:rar,notes:sc.kind!=='base'?sc.name+(c.tag?' · '+c.tag:''):(c.tag||''),wish:false})};
 $('#modes').onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;mode=b.dataset.m;filter='all';document.querySelectorAll('#seg button').forEach((x,n)=>x.classList.toggle('on',n===0));render()};
 $('#addBtn').onclick=()=>edit();
+$('#nextRace').onclick=racesSheet;
 $('#scanBtn').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('#scanIn').click()}};
 $('#scanIn').onchange=e=>{const file=e.target.files[0];e.target.value='';if(!file)return;shrink(file).then(scan)};
 
