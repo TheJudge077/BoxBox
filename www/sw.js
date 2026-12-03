@@ -1,6 +1,6 @@
 // Box Box service worker: keeps the app working offline and picks up new versions.
 // Bump VERSION on every release so phones fetch the new files.
-const VERSION = 'boxbox-1.0.1';
+const VERSION = 'boxbox-1.0.2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/favicon.png'];
 const RUNTIME = 'boxbox-runtime'; // fonts and the text reader, kept across versions
 
@@ -19,7 +19,7 @@ self.addEventListener('fetch', e => {
 
   // The app page: network first so updates show up straight away, cached copy when offline.
   if (req.mode === 'navigate' || (url.origin === location.origin && url.pathname.endsWith('/index.html'))) {
-    e.respondWith(fetch(req).then(res => {
+    e.respondWith(fetch(req, { cache: 'no-cache' }).then(res => {
       const copy = res.clone(); caches.open(VERSION).then(c => c.put('index.html', copy)); return res;
     }).catch(() => caches.match('index.html')));
     return;
