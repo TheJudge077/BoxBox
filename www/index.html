@@ -104,6 +104,7 @@ main{max-width:1240px;margin:0 auto;padding:18px max(4vw,16px) 80px}
 .sleeve em{font-style:normal;font-size:12px;color:var(--acc);font-weight:600}
 .sleeve .wtag{position:absolute;top:6px;right:6px;background:var(--acc);color:#fff;font-size:11px;font-weight:600;padding:2px 6px;border-radius:3px}
 .clctl{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.clctl:empty{display:none}.clsel{display:flex;flex-direction:column;gap:4px;margin:0;flex:1 1 220px;color:var(--mute);font-size:13px}.clsel .sel{width:100%}
+.sleeve b.nm{font-size:clamp(12px,2.6vw,16px);color:var(--ink);opacity:.55}
 .sleeve b.long{font-size:clamp(12px,2.6vw,18px);white-space:nowrap;overflow:hidden;text-overflow:clip}
 .nextrace{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:14px;width:100%;margin:0 0 16px;padding:10px 14px;border-radius:10px;background:var(--ink);color:var(--bg);cursor:pointer;position:relative;overflow:hidden}
 .nextrace:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -232,7 +233,7 @@ const money=n=>{try{return new Intl.NumberFormat('en-ZA',{style:'currency',curre
 const RAR=['Base','Insert','Parallel','Numbered','1 of 1','Autograph','Relic'];
 const rk=r=>String(r||'Base').replace(/\s/g,'');
 let state={cols:[],items:[]},cur='all',filter='all',query='',sort='checklist',db=null,persist=false,fromItem=null,pending=null,draftImg=null;
-const APP_VERSION='1.4.0';
+const APP_VERSION='1.5.0';
 // Race calendar: end of 2026 season + 2027 (F1/FIA calendar, announced Sept 2026)
 const RACES=[["2026", "Abu Dhabi Grand Prix", "Yas Marina", "2026-12-04", "2026-12-06", 0], ["2027", "Bahrain Grand Prix", "Sakhir", "2027-03-12", "2027-03-14", 1], ["2027", "Saudi Arabian Grand Prix", "Jeddah", "2027-03-19", "2027-03-21", 0], ["2027", "Australian Grand Prix", "Melbourne", "2027-04-02", "2027-04-04", 1], ["2027", "Japanese Grand Prix", "Suzuka", "2027-04-09", "2027-04-11", 1], ["2027", "Chinese Grand Prix", "Shanghai", "2027-04-16", "2027-04-18", 0], ["2027", "Miami Grand Prix", "Miami", "2027-04-30", "2027-05-02", 0], ["2027", "Canadian Grand Prix", "Montreal", "2027-05-21", "2027-05-23", 1], ["2027", "Monaco Grand Prix", "Monte Carlo", "2027-06-04", "2027-06-06", 1], ["2027", "Portuguese Grand Prix", "Portimão", "2027-06-18", "2027-06-20", 0], ["2027", "British Grand Prix", "Silverstone", "2027-07-02", "2027-07-04", 1], ["2027", "Austrian Grand Prix", "Spielberg", "2027-07-09", "2027-07-11", 0], ["2027", "Belgian Grand Prix", "Spa-Francorchamps", "2027-07-23", "2027-07-25", 0], ["2027", "Hungarian Grand Prix", "Budapest", "2027-07-30", "2027-08-01", 0], ["2027", "Italian Grand Prix", "Monza", "2027-09-03", "2027-09-05", 1], ["2027", "Spanish Grand Prix", "Madrid", "2027-09-10", "2027-09-12", 0], ["2027", "Azerbaijan Grand Prix", "Baku", "2027-09-24", "2027-09-26", 0], ["2027", "Turkish Grand Prix", "Istanbul", "2027-10-01", "2027-10-03", 0], ["2027", "Singapore Grand Prix", "Marina Bay", "2027-10-08", "2027-10-10", 0], ["2027", "United States Grand Prix", "Austin", "2027-10-22", "2027-10-24", 0], ["2027", "Mexico City Grand Prix", "Mexico City", "2027-10-29", "2027-10-31", 0], ["2027", "São Paulo Grand Prix", "Interlagos", "2027-11-05", "2027-11-07", 1], ["2027", "Las Vegas Grand Prix", "Las Vegas", "2027-11-18", "2027-11-20", 0], ["2027", "Qatar Grand Prix", "Lusail", "2027-12-03", "2027-12-05", 1], ["2027", "Abu Dhabi Grand Prix", "Yas Marina", "2027-12-10", "2027-12-12", 1]];
 // The installed app runs from GitHub Pages; inside Claude the page is sandboxed (no downloads, no outside downloads for the text reader)
@@ -240,7 +241,7 @@ const STANDALONE=/github\.io$/.test(location.hostname)||['localhost','127.0.0.1'
 const KEY='f1cards';
 let CL=[];
 // Full checklists (base, inserts, autographs, relics + parallels) live in checklists.json
-function prepCL(data){CL=data;CL.forEach(s=>{s.secs=s.sections.map(sc=>{sc.list=sc.cards.split('\n').map(l=>{const [no,name,sub,team,tag]=l.split('|');return{no,name,sub:sub||'',team:team||'',tag:tag||'',sec:sc.name,kind:sc.kind}});return sc});s.list=s.secs[0].list;s.all=s.secs.flatMap(sc=>sc.list);s.label=s.season+' '+(s.set.startsWith('Turbo')?'Turbo Attax':'Chrome')})}
+function prepCL(data){CL=data;CL.forEach(s=>{s.secs=s.sections.map(sc=>{sc.list=sc.cards.split('\n').map(l=>{const [no,name,sub,team,tag]=l.split('|');return{no,name,sub:sub||'',team:team||'',tag:tag||'',sec:sc.name,kind:sc.kind}});return sc});s.list=s.secs.filter(sc=>sc.kind==='base').flatMap(sc=>sc.list);s.all=s.secs.flatMap(sc=>sc.list);s.label=s.season+' '+({'Topps Chrome F1':'Chrome','Turbo Attax F1':'Turbo Attax','Topps F1 Eccellenza':'Eccellenza','Topps F1 Lights Out':'Lights Out','Topps Finest F1':'Finest','Topps Composite F1':'Composite'}[s.set]||s.set)})}
 const clReady=fetch('checklists.json').then(r=>r.json()).then(prepCL).catch(()=>{});
 const nset=s=>String(s||'').toLowerCase().replace(/formula\s*(one|1)/g,'f1').replace(/[^a-z0-9]/g,'');
 const nno=n=>String(n||'').replace(/^#/,'').trim().toLowerCase();
@@ -249,6 +250,7 @@ const findCL=(set,season)=>CL.find(s=>nset(s.set)===nset(set)&&s.season===String
 let mode='cards',curCL='tc26',curSec={},curPar={};
 // parallel names compared loosely: 'Gold Refractors /50' == 'gold refractor'
 const npar=p=>{const x=String(p||'').toLowerCase().replace(/1\/1|\/\s*[\d,]+/g,'').replace(/refractors\b/g,'refractor').replace(/[^a-z0-9]/g,'');return x==='base'?'':x};
+const noNum=n=>String(n||'').startsWith('~');const showNo=n=>noNum(n)?'':String(n||'');
 const kindRar=k=>({auto:'Autograph',relic:'Relic',insert:'Insert',sp:'Insert'}[k]||'Base');
 
 /* ---------- storage on this device ---------- */
@@ -313,7 +315,7 @@ function render(){
   const cn=x=>{const m=String(x||'').match(/\d+/);return m?+m[0]:1e9};
   const sorters={checklist:(a,b)=>(a.set||'').localeCompare(b.set||'')||(a.season||'').localeCompare(b.season||'')||cn(a.no)-cn(b.no)||String(a.no||'').localeCompare(String(b.no||'')),new:(a,b)=>b.added-a.added,value:(a,b)=>(b.value||0)-(a.value||0),driver:(a,b)=>(a.driver||'').localeCompare(b.driver||''),season:(a,b)=>(b.season||'').localeCompare(a.season||'')};
   const list=state.items.filter(i=>(cur==='all'||i.col===cur)&&(filter==='all'||(filter==='wish')===!!i.wish)&&(!q||[i.driver,i.team,i.season,i.set,i.no,i.parallel,i.rarity,i.serial,i.grade,i.notes,...(i.tags||[])].join(' ').toLowerCase().includes(q))).sort(sorters[sort]);
-  $('#grid').innerHTML=list.length?list.map(i=>`<button class="plate" data-i="${i.id}">${cardHTML(i)}<div class="lab">${i.value&&!i.wish?`<span class="v num">${money(i.value)}</span>`:''}${i.no?`<span class="cno">#${esc(i.no)}</span>`:''}<h3>${(()=>{const p=(i.driver||'Untitled card').split(' ');const l=p.pop();return (p.length?`<span class="fn">${esc(p.join(' '))} </span>`:'')+esc(l)})()}</h3><p>${esc([i.season,i.set,i.parallel].filter(Boolean).join(' · ')||i.team)}</p></div></button>`).join('')
+  $('#grid').innerHTML=list.length?list.map(i=>`<button class="plate" data-i="${i.id}">${cardHTML(i)}<div class="lab">${i.value&&!i.wish?`<span class="v num">${money(i.value)}</span>`:''}${showNo(i.no)?`<span class="cno">#${esc(i.no)}</span>`:''}<h3>${(()=>{const p=(i.driver||'Untitled card').split(' ');const l=p.pop();return (p.length?`<span class="fn">${esc(p.join(' '))} </span>`:'')+esc(l)})()}</h3><p>${esc([i.season,i.set,i.parallel].filter(Boolean).join(' · ')||i.team)}</p></div></button>`).join('')
     :`<div class="empty" style="grid-column:1/-1"><h2>${state.items.length?'No cards match':'Empty binder'}</h2><p>${state.items.length?'Try another search or filter.':'Add your first card to start the collection.'}</p></div>`;
   $('#note').textContent=(state.sample?'These sample cards and values are only here so you can try things out. Delete them any time. ':'')+(persist?'Everything is saved in this browser on this device. Values in rand.':'This browser blocked on-device storage, so changes last only until you close the page.');
   const uniq=k=>[...new Set(state.items.map(i=>i[k]).filter(Boolean))].map(v=>`<option value="${esc(v)}">`).join('');
@@ -347,11 +349,11 @@ function renderCL(){
   for(const x of list){
     if(si===0){const g=x.c.sub||x.c.team;if(g!==last&&g){const n=cards.filter(c=>(c.sub||c.team)===g);const hv=n.filter(c=>(idx[ckey(s.set,s.season,c.no)+'|'+want]||[]).some(i=>!i.wish)).length;html+=`<h3 class="subhead">${esc(g)}<small>${hv}/${n.length}</small></h3>`}last=g}
     const extra=x.c.tag?` · ${esc(x.c.tag)}`:'';
-    if(x.own.length){const i=x.own[0];html+=`<button class="plate" data-i="${i.id}">${cardHTML(i)}<div class="lab"><span class="cno">#${esc(x.c.no)}${x.own.length>1?` · ×${x.own.length}`:''}</span><h3>${short(x.c.name)}</h3><p>${esc(i.parallel||(P?P.n:'Base'))}${extra}</p></div></button>`}
-    else html+=`<button class="plate slot" data-slot="${esc(x.c.no)}" ${x.wish.length?`data-wi="${x.wish[0].id}"`:''} aria-label="Add #${esc(x.c.no)} ${esc(x.c.name)}"><div class="slab raw"><div class="lbl"><span>.</span><span>.</span></div><div class="sleeve">${x.wish.length?'<span class="wtag">Wishlist</span>':''}<b class="${x.c.no.length>4?'long':''}">${esc(x.c.no)}</b><div><span>${esc(x.c.name)}${x.c.tag?`<br>${esc(x.c.tag)}`:''}${P&&P.run?`<br>${esc(P.run)}`:''}</span><br><em>+ Add</em></div></div></div></button>`;
+    if(x.own.length){const i=x.own[0];html+=`<button class="plate" data-i="${i.id}">${cardHTML(i)}<div class="lab"><span class="cno">${noNum(x.c.no)?esc(sc.name):'#'+esc(x.c.no)}${x.own.length>1?` · ×${x.own.length}`:''}</span><h3>${short(x.c.name)}</h3><p>${esc(i.parallel||(P?P.n:'Base'))}${extra}</p></div></button>`}
+    else html+=`<button class="plate slot" data-slot="${esc(x.c.no)}" ${x.wish.length?`data-wi="${x.wish[0].id}"`:''} aria-label="Add ${esc(showNo(x.c.no))} ${esc(x.c.name)}"><div class="slab raw"><div class="lbl"><span>.</span><span>.</span></div><div class="sleeve">${x.wish.length?'<span class="wtag">Wishlist</span>':''}<b class="${noNum(x.c.no)?'long nm':x.c.no.length>4?'long':''}">${noNum(x.c.no)?esc(x.c.name.split(' / ')[0].split(' ').slice(-1)[0]):esc(x.c.no)}</b><div><span>${esc(x.c.name)}${x.c.tag?`<br>${esc(x.c.tag)}`:''}${P&&P.run?`<br>${esc(P.run)}`:''}</span><br><em>+ Add</em></div></div></div></button>`;
   }
   $('#grid').innerHTML=html||`<div class="empty" style="grid-column:1/-1"><h2>${filter==='owned'?'None yet':'Nothing matches'}</h2><p>${filter==='owned'?'Cards you add from here show up in this view.':'Try another search.'}</p></div>`;
-  $('#note').textContent=`${s.label} · ${sc.name}${P?' · '+P.n:''}: ${tot} cards. Checklist from ${s.src}.${P&&P.only?' This parallel only exists for some cards, so only those are shown.':''} A card counts when its set, season, card number and parallel match.`;
+  $('#note').textContent=`${s.label}${s.note?' ('+s.note+')':''} · ${sc.name}${P?' · '+P.n:''}: ${tot} cards. Checklist from ${s.src}.${P&&P.only?' This parallel only exists for some cards, so only those are shown.':''} A card counts when its set, season, card number and parallel match.`;
 }
 
 /* ---------- race calendar ---------- */
@@ -383,12 +385,12 @@ function close(){sheet.classList.remove('on')}
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)}
 
 // SportsCardsPro lists cards as "<year> Topps <set>" + "<player> #<number>": search the same way so it lands on one card
-function scpQuery(i){const set=String(i.set||'').trim();const full=/^topps/i.test(set)||!set?set:'Topps '+set;return [i.season,full,i.driver,i.no?'#'+String(i.no).replace(/^#/,''):''].filter(Boolean).join(' ')}
-function priceQuery(i){const den=(i.serial||'').match(/\/\s*\d+/);return [i.season,i.set,i.driver,i.no?'#'+String(i.no).replace(/^#/,''):'',i.parallel,den?den[0].replace(/\s/g,''):'',i.grade].filter(Boolean).join(' ')}
+function scpQuery(i){const set=String(i.set||'').trim();const full=/^topps/i.test(set)||!set?set:'Topps '+set;return [i.season,full,i.driver,showNo(i.no)?'#'+String(i.no).replace(/^#/,''):''].filter(Boolean).join(' ')}
+function priceQuery(i){const den=(i.serial||'').match(/\/\s*\d+/);return [i.season,i.set,i.driver,showNo(i.no)?'#'+String(i.no).replace(/^#/,''):'',i.parallel,den?den[0].replace(/\s/g,''):'',i.grade].filter(Boolean).join(' ')}
 function view(id){
   const i=state.items.find(x=>x.id===id);if(!i)return;
   const gain=(+i.value||0)-(+i.paid||0);
-  const rows=[['Team',i.team],['Season',i.season],['Set',i.set],['Card no.',i.no&&'#'+i.no],['Parallel',i.parallel],['Rarity',i.rarity],['Serial',i.serial],['Grade',i.grade],['Binder',colName(i.col)],['Paid',i.paid?money(i.paid):''],['Value',i.value?money(i.value):'']].filter(r=>r[1]);
+  const rows=[['Team',i.team],['Season',i.season],['Set',i.set],['Card no.',showNo(i.no)&&'#'+i.no],['Parallel',i.parallel],['Rarity',i.rarity],['Serial',i.serial],['Grade',i.grade],['Binder',colName(i.col)],['Paid',i.paid?money(i.paid):''],['Value',i.value?money(i.value):'']].filter(r=>r[1]);
   open(`<p style="color:var(--mute);margin:8px 0 0">${esc(i.wish?'Wishlist':colName(i.col))}</p><h2>${esc(i.driver||'Untitled card')}</h2>
   <div class="spec">${cardHTML(i,true)}<div>
   <dl>${rows.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${i.paid&&i.value&&!i.wish?`<dt>Gain</dt><dd class="num" style="color:var(${gain>=0?'--up':'--down'})">${gain>=0?'+':'−'}${money(Math.abs(gain))}</dd>`:''}</dl>
@@ -406,7 +408,7 @@ function edit(id,pre){
   if(!state.cols.length){fromItem={};editCol();toast('First, name your binder');return}
   const i=state.items.find(x=>x.id===id)||Object.assign({col:cur!=='all'?cur:state.cols[0].id,driver:'',team:'',season:String(new Date().getFullYear()),set:'',no:'',parallel:'',rarity:'Base',serial:'',grade:'',paid:'',value:'',notes:'',tags:[],img:null,wish:filter==='wish'},pre||{});
   draftImg=i.img;
-  const f=(k,l,o='')=>`<div><label for="f_${k}">${l}</label><input class="in" id="f_${k}" value="${esc(i[k])}" ${o}></div>`;
+  const f=(k,l,o='')=>`<div><label for="f_${k}">${l}</label><input class="in" id="f_${k}" value="${esc(k==='no'?showNo(i[k]):i[k])}" ${o}></div>`;
   open(`<h2>${id?'Edit card':'New card'}</h2>
   <label>Photo of the card</label><label class="drop" id="drop" for="fImg">${i.img?`<img src="${i.img}" alt="">`:'Tap to add a photo'}</label>
   <input type="file" id="fImg" class="vh" accept="image/*">
@@ -414,7 +416,7 @@ function edit(id,pre){
   <input type="file" id="fCam" class="vh" accept="image/*" capture="environment">
   <div class="two">${f('driver','Driver','list="dlDrivers" autocomplete="off"')}${f('team','Team','list="dlTeams" autocomplete="off"')}
   ${f('season','Season','inputmode="numeric"')}${f('set','Set','list="dlSets" placeholder="e.g. Topps Chrome F1"')}
-  <div>${f('no','Card no.','placeholder="From the back of the card"')}<p class="hint" id="clHint"></p></div>${f('parallel','Parallel','placeholder="e.g. Gold Refractor"')}
+  <div>${f('no','Card no.','placeholder="From the back of the card"')}<input type="hidden" id="f_slot" value="${noNum(i.no)?esc(i.no):''}"><p class="hint" id="clHint"></p></div>${f('parallel','Parallel','placeholder="e.g. Gold Refractor"')}
   <div><label for="f_rarity">Rarity</label><select class="in" id="f_rarity">${RAR.map(r=>`<option ${r===i.rarity?'selected':''}>${r}</option>`).join('')}</select></div>
   ${f('serial','Serial no.','placeholder="e.g. 27/50"')}
   ${f('grade','Grade','placeholder="e.g. PSA 10 (blank if raw)"')}
@@ -427,14 +429,14 @@ function edit(id,pre){
   const got=e=>{const file=e.target.files[0];if(file)shrink(file).then(u=>{draftImg=u;$('#drop').innerHTML=`<img src="${u}" alt="">`})};
   $('#fImg').onchange=got;$('#fCam').onchange=got;
   $('#f_col').onchange=()=>{if($('#f_col').value!=='__new')return;fromItem={...read(),_id:id||''};editCol()};
-  const look=()=>{const s=findCL($('#f_set').value,$('#f_season').value);const c=s&&s.all&&s.all.find(x=>x.no.toLowerCase()===nno($('#f_no').value));
-    $('#clHint').textContent=c?`Checklist: ${c.name} · ${c.kind==='base'?(c.sub||'Base Set'):c.sec}${c.tag?' · '+c.tag:''}`:(s&&$('#f_no').value?'Not in this checklist':'');
+  const look=()=>{const s=findCL($('#f_set').value,$('#f_season').value);const key=nno($('#f_no').value)||String($('#f_slot').value||'').toLowerCase();const c=s&&s.all&&key&&s.all.find(x=>x.no.toLowerCase()===key);
+    $('#clHint').textContent=c?`Checklist: ${c.name} · ${c.kind==='base'?(c.sub||c.sec):c.sec}${c.tag?' · '+c.tag:''}`:(s&&$('#f_no').value?'Not in this checklist':'');
     if(c&&!$('#f_driver').value){$('#f_driver').value=c.name.replace(/ RC$/,'');if(c.team&&!$('#f_team').value)$('#f_team').value=c.team}};
   ['f_no','f_set','f_season'].forEach(k=>$('#'+k).addEventListener('input',look));look();
   if(!id&&!pre)setTimeout(()=>$('#f_driver').focus(),50);
 }
 const FIELDS=['driver','team','season','set','no','parallel','rarity','serial','grade','paid','value','notes'];
-function read(){const o={};FIELDS.forEach(k=>o[k]=$('#f_'+k).value.trim());o.paid=o.paid===''?'':+o.paid.replace(/[^\d.]/g,'')||0;o.value=o.value===''?'':+o.value.replace(/[^\d.]/g,'')||0;o.tags=$('#f_tags').value.split(',').map(s=>s.trim()).filter(Boolean);o.wish=$('#f_wish').checked;o.img=draftImg;o.col=$('#f_col').value;return o}
+function read(){const o={};FIELDS.forEach(k=>o[k]=$('#f_'+k).value.trim());if(!o.no&&$('#f_slot').value)o.no=$('#f_slot').value;o.paid=o.paid===''?'':+o.paid.replace(/[^\d.]/g,'')||0;o.value=o.value===''?'':+o.value.replace(/[^\d.]/g,'')||0;o.tags=$('#f_tags').value.split(',').map(s=>s.trim()).filter(Boolean);o.wish=$('#f_wish').checked;o.img=draftImg;o.col=$('#f_col').value;return o}
 function shrink(file){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const m=1100,s=Math.min(1,m/Math.max(im.width,im.height));const cv=document.createElement('canvas');cv.width=Math.round(im.width*s);cv.height=Math.round(im.height*s);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);res(cv.toDataURL('image/jpeg',.84))};im.onerror=()=>res(r.result);im.src=r.result};r.readAsDataURL(file)})}
 function saveItem(id){
   const d=read();if(!d.driver){$('#f_driver').focus();toast('Add the driver');return}

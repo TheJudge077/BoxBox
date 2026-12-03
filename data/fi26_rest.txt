@@ -1,0 +1,158 @@
+## Finest Autographs | auto | Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+FAC-AA Alex Albon
+FAC-AD Alexander Dunne
+FAC-AL Arvid Lindblad
+FAC-CH Colton Herta
+FAC-CL Charles Leclerc
+FAC-CS Carlos Sainz
+FAC-EF Emerson Fittipaldi
+FAC-EO Esteban Ocon
+FAC-FA Fernando Alonso
+FAC-FC Franco Colapinto
+FAC-GB Gabriel Bortoleto
+FAC-GM Gabriele Minì
+FAC-GR George Russell
+FAC-IH Isack Hadjar
+FAC-JD Joshua Dürksen
+FAC-KA Kimi Antonelli
+FAC-LH Lewis Hamilton
+FAC-LL Liam Lawson
+FAC-LN Lando Norris
+FAC-LS Lance Stroll
+FAC-LVH Laurens van Hoepen
+FAC-MV Max Verstappen
+FAC-NH Nico Hulkenberg
+FAC-NT Nikola Tsolov
+FAC-OB Oliver Bearman
+FAC-OP Oscar Piastri
+FAC-PG Pierre Gasly
+FAC-RB Roman Bilinski
+FAC-RC Rafael Câmara
+FAC-RV Rafael Villagómez
+FAC-SM Sebastián Montoya
+FAC-SP Sergio Perez
+FAC-TI Tasanapol Inthraphuvasak
+FAC-VB Valtteri Bottas
+## Finest Drivers Autographs | auto | Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@G22 FDA-
+## Finest Duos Signatures | auto | Superfractor 1/1
+FDS-ALP Pierre Gasly & Franco Colapinto
+FDS-AM Fernando Alonso & Lance Stroll
+FDS-AUDI Gabriel Bortoleto & Nico Hulkenberg
+FDS-CAD Sergio Perez & Valtteri Bottas
+FDS-MAMG George Russell & Kimi Antonelli
+FDS-McL Lando Norris & Oscar Piastri
+FDS-RBR Max Verstappen & Isack Hadjar
+FDS-SF Lewis Hamilton & Charles Leclerc
+FDS-TGRH Oliver Bearman & Esteban Ocon
+FDS-VCARB Arvid Lindblad & Liam Lawson
+FDS-WIL Alex Albon & Carlos Sainz
+## Signature Fashion | auto | Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+SF-AA Alex Albon
+SF-AL Arvid Lindblad
+SF-FA Fernando Alonso
+SF-GB Gabriel Bortoleto
+SF-GR George Russell
+SF-LH Lewis Hamilton
+SF-MV Max Verstappen
+SF-OB Oliver Bearman
+SF-OP Oscar Piastri
+SF-PG Pierre Gasly
+SF-SP Sergio Perez
+## Starting Grid Signatures | auto | Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@G22 SGS-
+## Finest Autograph Relics | relic | Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@G22 FAR-
+## F1 Relics | relic | Purple Refractor /75; Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@G22 F1R- +GV:Gilles Villeneuve
+## Finest Relics | relic | Purple Refractor /75; Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@G22 FR- +AP:Alain Prost +DC:David Coulthard +KR:Kimi Räikkönen
+## Raceday Relics | relic | Purple Refractor /75; Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@G22 RR- +JPM:Juan Pablo Montoya +MS:Michael Schumacher +NM:Nigel Mansell
+## Track Attack Relics | relic | Purple Refractor /75; Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@G22 TAR- +JV:Jacques Villeneuve +MH:Mika Häkkinen +MW:Mark Webber
+## Finest Drivers | insert | Checkerboard Refractor; Refractor; Green Refractor /99; Purple Refractor /75; Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@SEQ FD- Michael Schumacher|Ayrton Senna|Graham Hill
+## Finest Formulas | insert | Checkerboard Refractor; Refractor; Green Refractor /99; Purple Refractor /75; Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@SEQ FF- Rafael Câmara|Colton Herta|Alexander Dunne
+## Finishers | insert | Checkerboard Refractor; Refractor; Green Refractor /99; Purple Refractor /75; Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@SEQ FIN- Noel León|Sebastián Montoya|Emerson Fittipaldi
+## Worlds Finest | insert | Checkerboard Refractor; Refractor; Green Refractor /99; Purple Refractor /75; Gold Refractor /50; Orange Refractor /25; Black Refractor /10; Red Refractor /5; Superfractor 1/1
+@SEQ WF- Jackie Stewart|Emerson Fittipaldi|Mika Häkkinen
+## Nightmare Fuel | insert | Superfractor 1/1
+@SEQ NF-
+## Finest Idols | insert | Bronze; Silver; Gold
+FI-1 Lando Norris
+FI-2 George Russell
+FI-3 Max Verstappen
+FI-4 Lewis Hamilton
+FI-5 Carlos Sainz
+FI-6 Fernando Alonso
+FI-7 Michael Schumacher
+FI-8 James Hunt
+FI-9 Ayrton Senna
+FI-10 Alain Prost
+## Finest Speed | insert |
+FS-1 Lando Norris
+FS-2 George Russell
+FS-3 Max Verstappen
+FS-4 Charles Leclerc
+FS-5 Alex Albon
+FS-6 Arvid Lindblad
+FS-7 Fernando Alonso
+FS-8 Esteban Ocon
+FS-9 Nico Hulkenberg
+FS-10 Franco Colapinto
+FS-11 Valtteri Bottas
+## Headliners | insert | Superfractor 1/1
+HEA-AL Arvid Lindblad
+HEA-EO Esteban Ocon
+HEA-FA Fernando Alonso
+HEA-FC Franco Colapinto
+HEA-GR George Russell
+HEA-IH Isack Hadjar
+HEA-KA Kimi Antonelli
+HEA-LL Liam Lawson
+HEA-LN Lando Norris
+HEA-LS Lance Stroll
+HEA-MV Max Verstappen
+HEA-OB Oliver Bearman
+HEA-OP Oscar Piastri
+HEA-PG Pierre Gasly
+HEA-SP Sergio Perez
+HEA-VB Valtteri Bottas
+## The Man | insert | Oil Spill Refractor /10; Red Refractor /5; Superfractor 1/1
+TM-1 Lando Norris
+TM-2 Kimi Antonelli
+TM-3 Max Verstappen
+TM-4 Lewis Hamilton
+TM-5 Alex Albon
+TM-6 Arvid Lindblad
+TM-7 Fernando Alonso
+TM-8 Oliver Bearman
+TM-9 Nico Hulkenberg
+TM-10 Pierre Gasly
+TM-11 Sergio Perez
+TM-12 Michael Schumacher
+TM-13 Ayrton Senna
+TM-14 Alain Prost
+TM-15 Mario Andretti
+TM-16 Jack Brabham
+TM-17 Mika Häkkinen
+TM-18 Jackie Stewart
+TM-19 Emerson Fittipaldi
+TM-20 Damon Hill
+TM-21 Nigel Mansell
+TM-22 Kimi Räikkönen
+TM-23 James Hunt
+TM-24 Graham Hill
+TM-25 Juan Pablo Montoya
+## Winners Circle | insert |
+WC-1 Lando Norris
+WC-2 Oscar Piastri
+WC-3 George Russell
+WC-4 Max Verstappen
+## The Grail | insert |
+G-3 Lando Norris
+G-6 Max Verstappen
+G-9 Oscar Piastri

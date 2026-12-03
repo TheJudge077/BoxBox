@@ -1,0 +1,189 @@
+## Base Set | base | Green /99; Purple /75; Gold /50; Orange /25; Black /10; Red (Silver Frame) /5; FoilFractor Gold Frame 1/1
+- Lando Norris [Lights Out]
+- Oscar Piastri [Lights Out]
+- George Russell [Lights Out]
+- Kimi Antonelli [Lights Out]
+- Max Verstappen [Lights Out]
+- Isack Hadjar [Lights Out]
+- Charles Leclerc [Lights Out]
+- Lewis Hamilton [Lights Out]
+- Alex Albon [Lights Out]
+- Carlos Sainz [Lights Out]
+- Pierre Gasly [Lights Out]
+- Franco Colapinto [Lights Out]
+- Fernando Alonso [Lights Out]
+- Lance Stroll [Lights Out]
+- Esteban Ocon [Lights Out]
+- Oliver Bearman [Lights Out]
+- Nico Hulkenberg [Lights Out]
+- Gabriel Bortoleto [Lights Out]
+- Liam Lawson [Lights Out]
+- Arvid Lindblad [Lights Out]
+- Sergio Perez [Lights Out]
+- Valtteri Bottas [Lights Out]
+- Lando Norris [Nero]
+- Oscar Piastri [Nero]
+- George Russell [Nero]
+- Kimi Antonelli [Nero]
+- Max Verstappen [Nero]
+- Isack Hadjar [Nero]
+- Charles Leclerc [Nero]
+- Lewis Hamilton [Nero]
+- Alex Albon [Nero]
+- Carlos Sainz [Nero]
+- Pierre Gasly [Nero]
+- Franco Colapinto [Nero]
+- Fernando Alonso [Nero]
+- Lance Stroll [Nero]
+- Esteban Ocon [Nero]
+- Oliver Bearman [Nero]
+- Nico Hulkenberg [Nero]
+- Gabriel Bortoleto [Nero]
+- Liam Lawson [Nero]
+- Arvid Lindblad [Nero]
+- Sergio Perez [Nero]
+- Valtteri Bottas [Nero]
+- McLaren: Stella / Norris / Piastri [Powertrain]
+- Mercedes: Wolff / Russell / Antonelli [Powertrain]
+- Red Bull: Mekies / Verstappen / Hadjar [Powertrain]
+- Ferrari: Vasseur / Leclerc / Hamilton [Powertrain]
+- Williams: Vowles / Albon / Sainz [Powertrain]
+- Alpine: Nielsen / Gasly / Colapinto [Powertrain]
+- Aston Martin: Newey / Alonso / Stroll [Powertrain]
+- Haas: Komatsu / Ocon / Bearman [Powertrain]
+- Audi: Binotto / Hulkenberg / Bortoleto [Powertrain]
+- Racing Bulls: Permane / Lawson / Lindblad [Powertrain]
+- Cadillac: Lowdon / Perez / Bottas [Powertrain]
+- George Russell [Lumina]
+- Kimi Antonelli [Lumina]
+- Charles Leclerc [Lumina]
+- Lewis Hamilton [Lumina]
+- Arvid Lindblad [Lumina]
+- Oliver Bearman [Lumina]
+- Lando Norris [Halo]
+- Oscar Piastri [Halo]
+- George Russell [Halo]
+- Kimi Antonelli [Halo]
+- Max Verstappen [Halo]
+- Isack Hadjar [Halo]
+- Charles Leclerc [Halo]
+- Lewis Hamilton [Halo]
+- Alex Albon [Halo]
+- Carlos Sainz [Halo]
+- Pierre Gasly [Halo]
+- Franco Colapinto [Halo]
+- Fernando Alonso [Halo]
+- Lance Stroll [Halo]
+- Esteban Ocon [Halo]
+- Oliver Bearman [Halo]
+- Nico Hulkenberg [Halo]
+- Gabriel Bortoleto [Halo]
+- Liam Lawson [Halo]
+- Arvid Lindblad [Halo]
+- Sergio Perez [Halo]
+- Valtteri Bottas [Halo]
+- George Russell [Radiance]
+- Kimi Antonelli [Radiance]
+- Arvid Lindblad [Radiance]
+- Gabriel Bortoleto [Radiance]
+- Lewis Hamilton [Radiance]
+- Max Verstappen [Radiance]
+- Charles Leclerc [Radiance]
+- Liam Lawson [Radiance]
+- Arvid Lindblad [Ignite]
+- Isack Hadjar [Ignite]
+- Kimi Antonelli [Ignite]
+- Gabriel Bortoleto [Ignite]
+- Franco Colapinto [Ignite]
+- Liam Lawson [Ignite]
+- Oliver Bearman [Ignite]
+- Nico Hulkenberg [Ignite]
+- Sergio Perez [Ignite]
+- Valtteri Bottas [Ignite]
+- Rafael Câmara [Next Gen]
+- Nikola Tsolov [Next Gen]
+- Gabriele Minì [Next Gen]
+- Sebastián Montoya [Next Gen]
+- Alexander Dunne [Next Gen]
+- Emerson Fittipaldi [Next Gen]
+- Freddie Slater [Next Gen]
+- Fernando Barrichello [Next Gen]
+- Ugo Ugochukwu [Next Gen]
+## Lights Out Autographs | auto | Gold /50; Orange /25; Black /10; Red /5; Foilfractor 1/1
+- Lando Norris
+- Oscar Piastri
+- George Russell
+- Max Verstappen
+- Isack Hadjar
+- Lewis Hamilton
+- Alex Albon
+- Franco Colapinto
+- Lance Stroll
+- Esteban Ocon
+- Nico Hulkenberg
+- Sergio Perez
+## Nero Autographs | auto | Gold /50; Orange /25; Black /10; Red /5; Foilfractor 1/1
+- Lando Norris
+- Oscar Piastri
+- Max Verstappen
+- Isack Hadjar
+- Carlos Sainz
+- Pierre Gasly
+- Fernando Alonso
+- Gabriel Bortoleto
+- Valtteri Bottas
+## Ignite Autographs | auto | Gold /50; Orange /25; Black /10; Red /5; Foilfractor 1/1
+- Arvid Lindblad
+- Kimi Antonelli
+- Liam Lawson
+- Oliver Bearman
+## F2 & F3 Short Print Autographs | auto | Gold /50; Orange /25; Black /10; Red /5; Foilfractor 1/1
+- Rafael Câmara
+- Joshua Dürksen
+- Ritomo Miyata
+- Colton Herta
+- Noel León
+- Nikola Tsolov
+- Dino Beganovic
+- Roman Bilinski
+- Gabriele Minì
+- Oliver Goethe
+- Sebastián Montoya
+- Mari Boya
+- Martinius Stenshorne
+- Alexander Dunne
+- Kush Maini
+- Tasanapol Inthraphuvasak
+- Emerson Fittipaldi
+- Cian Shields
+- Nico Varrone
+- Rafael Villagómez
+- Laurens van Hoepen
+- John Bennett
+- Théophile Naël
+- Ugo Ugochukwu
+- Noah Strømsted
+- Freddie Slater
+- Matteo de Palo
+- Mattia Colnaghi
+- Tuukka Taponen
+- Alessandro Giusti
+- Taito Kato
+- Maciej Gładysz
+- Kanato Le
+- Hiyu Yamakoshi
+- Bruno del Pino
+- Pedro Clerot
+- Brando Badoer
+- Christian Ho
+- Louis Sharp
+- James Wharton
+- Jin Nakamura
+- Brad Benavides
+- Yevan David
+- Fernando Barrichello
+- Nicola Lacorte
+- Nandhavud Bhirombhakdi
+- Gerrard Xie
+## Only1 Autograph | auto | 1/1
+- Alain Prost

@@ -1,0 +1,480 @@
+## Eccellenza | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Adrian Newey
+- Alan Permane
+- Alex Albon
+- Andrea Stella
+- Arvid Lindblad
+- Ayao Komatsu
+- Carlos Sainz
+- Charles Leclerc
+- Esteban Ocon
+- Fernando Alonso
+- Franco Colapinto
+- Frédéric Vasseur
+- Gabriel Bortoleto
+- George Russell
+- Graeme Lowdon
+- Isack Hadjar
+- James Vowles
+- Kimi Antonelli
+- Lance Stroll
+- Lando Norris
+- Laurent Mekies
+- Lewis Hamilton
+- Liam Lawson
+- Mattia Binotto
+- Max Verstappen
+- Nico Hülkenberg
+- Oliver Bearman
+- Oscar Piastri
+- Pierre Gasly
+- Sergio Perez
+- Steve Nielsen
+- Toto Wolff
+- Valtteri Bottas
+## La Passione | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Arvid Lindblad
+- Carlos Sainz
+- Charles Leclerc
+- Esteban Ocon
+- Fernando Alonso
+- Franco Colapinto
+- Gabriel Bortoleto
+- George Russell
+- Isack Hadjar
+- Kimi Antonelli
+- Lance Stroll
+- Lando Norris
+- Lewis Hamilton
+- Liam Lawson
+- Max Verstappen
+- Nico Hülkenberg
+- Oliver Bearman
+- Oscar Piastri
+- Pierre Gasly
+- Sergio Perez
+- Valtteri Bottas
+## Numero | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Arvid Lindblad
+- Carlos Sainz
+- Charles Leclerc
+- Esteban Ocon
+- Fernando Alonso
+- Franco Colapinto
+- Gabriel Bortoleto
+- George Russell
+- Isack Hadjar
+- Kimi Antonelli
+- Lance Stroll
+- Lando Norris
+- Lewis Hamilton
+- Liam Lawson
+- Max Verstappen
+- Nico Hülkenberg
+- Oliver Bearman
+- Oscar Piastri
+- Pierre Gasly
+- Sergio Perez
+- Valtteri Bottas
+## Aquilifer | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Charles Leclerc
+- George Russell
+- Lance Stroll
+- Lando Norris
+- Max Verstappen
+- Pierre Gasly
+## Centuriano | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Carlos Sainz
+- Charles Leclerc
+- Fernando Alonso
+- George Russell
+- Lando Norris
+- Lewis Hamilton
+- Max Verstappen
+- Nico Hülkenberg
+- Sergio Perez
+- Valtteri Bottas
+## Esordienti | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Arvid Lindblad
+- Franco Colapinto
+- Gabriel Bortoleto
+- Isack Hadjar
+- Kimi Antonelli
+- Liam Lawson
+- Oliver Bearman
+- Oscar Piastri
+## Historico | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alain Prost
+- Ayrton Senna
+- Damon Hill
+- Emerson Fittipaldi
+- Graham Hill
+- Jack Brabham
+- Jackie Stewart
+- Jacques Villeneuve
+- James Hunt
+- Jody Scheckter
+- Juan Manuel Fangio
+- Kimi Räikkönen
+- Mario Andretti
+- Michael Schumacher
+- Mika Häkkinen
+- Mike Hawthorn
+- Nigel Mansell
+## La Squadra | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon / Carlos Sainz
+- Charles Leclerc / Lewis Hamilton
+- Esteban Ocon / Oliver Bearman
+- Fernando Alonso / Lance Stroll
+- George Russell / Kimi Antonelli
+- Lando Norris / Oscar Piastri
+- Liam Lawson / Arvid Lindblad
+- Max Verstappen / Isack Hadjar
+- Nico Hülkenberg / Gabriel Bortoleto
+- Pierre Gasly / Franco Colapinto
+- Sergio Perez / Valtteri Bottas
+## Macchina da Corsa | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- McLaren
+- Mercedes
+- Red Bull
+- Ferrari
+- Williams
+- Alpine
+- Aston Martin
+- Haas
+- Audi
+- Racing Bulls
+- Cadillac
+## Supremo | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alain Prost
+- Ayrton Senna
+- Damon Hill
+- Emerson Fittipaldi
+- Fernando Alonso
+- Graham Hill
+- Jack Brabham
+- Jacques Villeneuve
+- Jody Scheckter
+- Juan Manuel Fangio
+- Kimi Räikkönen
+- Lando Norris
+- Lewis Hamilton
+- Max Verstappen
+- Michael Schumacher
+- Mika Häkkinen
+- Mike Hawthorn
+- Nigel Mansell
+## Veterano | base | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alain Prost
+- Ayrton Senna
+- Damon Hill
+- David Coulthard
+- Didier Pironi
+- Emerson Fittipaldi
+- Gerhard Berger
+- Giancarlo Fisichella
+- Gilles Villeneuve
+- Graham Hill
+- Jack Brabham
+- Jackie Stewart
+- Jacques Villeneuve
+- James Hunt
+- Jean Alesi
+- Jody Scheckter
+- Juan Manuel Fangio
+- Juan Pablo Montoya
+- Kimi Räikkönen
+- Mario Andretti
+- Mark Webber
+- Martin Brundle
+- Michael Schumacher
+- Mika Häkkinen
+- Mike Hawthorn
+- Nigel Mansell
+- Riccardo Patrese
+- Rubens Barrichello
+- Stirling Moss
+## Lucente | insert | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Arvid Lindblad
+- Carlos Sainz
+- Charles Leclerc
+- Esteban Ocon
+- Fernando Alonso
+- Franco Colapinto
+- Gabriel Bortoleto
+- George Russell
+- Isack Hadjar
+- Kimi Antonelli
+- Lance Stroll
+- Lando Norris
+- Lewis Hamilton
+- Liam Lawson
+- Max Verstappen
+- Nico Hülkenberg
+- Oliver Bearman
+- Oscar Piastri
+- Pierre Gasly
+- Sergio Perez
+- Valtteri Bottas
+## On-Card Autographs | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Arvid Lindblad
+- Carlos Sainz
+- Charles Leclerc
+- Esteban Ocon
+- Fernando Alonso
+- Franco Colapinto
+- Gabriel Bortoleto
+- George Russell
+- Isack Hadjar
+- Kimi Antonelli
+- Lance Stroll
+- Lando Norris
+- Lewis Hamilton
+- Liam Lawson
+- Max Verstappen
+- Nico Hülkenberg
+- Oliver Bearman
+- Oscar Piastri
+- Pierre Gasly
+- Sergio Perez
+- Valtteri Bottas
+## Eccellenza Autographs | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Esteban Ocon
+- Fernando Alonso
+- Franco Colapinto
+- Gabriel Bortoleto
+- Isack Hadjar
+- Lance Stroll
+- Lando Norris
+- Lewis Hamilton
+- Liam Lawson
+- Max Verstappen
+- Nico Hülkenberg
+- Oliver Bearman
+- Oscar Piastri
+## Aquilifer Autographs | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Lando Norris
+- Max Verstappen
+## Centuriano Autographs | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Fernando Alonso
+- Lando Norris
+- Lewis Hamilton
+- Max Verstappen
+- Nico Hülkenberg
+## Esordienti Autographs | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Arvid Lindblad
+- Franco Colapinto
+- Gabriel Bortoleto
+- Isack Hadjar
+- Kimi Antonelli
+- Liam Lawson
+- Oliver Bearman
+- Oscar Piastri
+## La Passione Autographs | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Esteban Ocon
+- Fernando Alonso
+- Gabriel Bortoleto
+- Isack Hadjar
+- Lando Norris
+- Lewis Hamilton
+- Liam Lawson
+- Nico Hülkenberg
+- Oliver Bearman
+- Oscar Piastri
+## Supremo Autographs | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alain Prost
+- Damon Hill
+- Emerson Fittipaldi
+- Fernando Alonso
+- Jacques Villeneuve
+- Jody Scheckter
+- Kimi Räikkönen
+- Lando Norris
+- Lewis Hamilton
+- Max Verstappen
+- Mika Häkkinen
+- Nigel Mansell
+## Veterano Autographs | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alain Prost
+- Damon Hill
+- David Coulthard
+- Emerson Fittipaldi
+- Gerhard Berger
+- Giancarlo Fisichella
+- Jacques Villeneuve
+- Jean Alesi
+- Jody Scheckter
+- Juan Pablo Montoya
+- Kimi Räikkönen
+- Mario Andretti
+- Mark Webber
+- Martin Brundle
+- Mika Häkkinen
+- Nigel Mansell
+- Riccardo Patrese
+- Rubens Barrichello
+## Lucente Autographs | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Fernando Alonso
+- Lando Norris
+- Lewis Hamilton
+- Max Verstappen
+- Oliver Bearman
+- Oscar Piastri
+## La Squadra Dual Autograph Books | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon / Carlos Sainz
+- Charles Leclerc / Lewis Hamilton
+- Esteban Ocon / Oliver Bearman
+- Fernando Alonso / Lance Stroll
+- George Russell / Kimi Antonelli
+- Lando Norris / Oscar Piastri
+- Liam Lawson / Arvid Lindblad
+- Max Verstappen / Isack Hadjar
+- Nico Hülkenberg / Gabriel Bortoleto
+- Pierre Gasly / Franco Colapinto
+- Sergio Perez / Valtteri Bottas
+## Veterano Dual Autograph Books | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alain Prost / Jean Alesi
+- David Coulthard / Mark Webber
+- Emerson Fittipaldi / Rubens Barrichello
+- Jacques Villeneuve / Damon Hill
+- Mika Häkkinen / Kimi Räikkönen
+- Nigel Mansell / Riccardo Patrese
+## Veterano Quad Autograph Books | auto | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alain Prost / Jean Alesi / Gerhard Berger / Nigel Mansell
+- Jackie Stewart / Emerson Fittipaldi / Jody Scheckter / Mario Andretti
+- Jacques Villeneuve / Damon Hill / Mika Häkkinen / Rubens Barrichello
+## Grande Fresco & Only1 Autographs | auto | 1/1
+- Grande Fresco: all 22 drivers
+- Only1: Lando Norris
+## Reliquia | relic | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alain Prost
+- Alex Albon
+- Andrea Stella
+- Arvid Lindblad
+- Ayao Komatsu
+- Carlos Sainz
+- Charles Leclerc
+- David Coulthard
+- Esteban Ocon
+- Fernando Alonso
+- Franco Colapinto
+- Frédéric Vasseur
+- Gabriel Bortoleto
+- George Russell
+- Gerhard Berger
+- Giancarlo Fisichella
+- Isack Hadjar
+- Jacques Villeneuve
+- James Vowles
+- Juan Pablo Montoya
+- Kimi Antonelli
+- Kimi Räikkönen
+- Lance Stroll
+- Lando Norris
+- Lewis Hamilton
+- Liam Lawson
+- Mark Webber
+- Mattia Binotto
+- Max Verstappen
+- Michael Schumacher
+- Mika Häkkinen
+- Nico Hülkenberg
+- Nigel Mansell
+- Oliver Bearman
+- Oscar Piastri
+- Pierre Gasly
+- Sergio Perez
+- Toto Wolff
+- Valtteri Bottas
+## Reliquia di Guanto | relic | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Carlos Sainz
+- Charles Leclerc
+- David Coulthard
+- Esteban Ocon
+- Fernando Alonso
+- Franco Colapinto
+- George Russell
+- Gerhard Berger
+- Jody Scheckter
+- Juan Pablo Montoya
+- Kimi Antonelli
+- Kimi Räikkönen
+- Lance Stroll
+- Lando Norris
+- Lewis Hamilton
+- Liam Lawson
+- Mario Andretti
+- Max Verstappen
+- Michael Schumacher
+- Mika Häkkinen
+- Oliver Bearman
+- Oscar Piastri
+- Pierre Gasly
+- Rubens Barrichello
+- Stirling Moss
+## Reliquia di Passamontagna | relic | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Fernando Alonso
+- Jody Scheckter
+- Kimi Räikkönen
+- Lance Stroll
+- Lando Norris
+- Max Verstappen
+- Mika Häkkinen
+- Oscar Piastri
+- Rubens Barrichello
+## Reliquia di Stivale | relic | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Charles Leclerc
+- David Coulthard
+- Franco Colapinto
+- Gerhard Berger
+- Kimi Antonelli
+- Kimi Räikkönen
+- Mika Häkkinen
+- Oscar Piastri
+## Reliquia Visiera | relic | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon
+- Fernando Alonso
+- Franco Colapinto
+- Jody Scheckter
+- Lando Norris
+- Liam Lawson
+- Oscar Piastri
+## Reliquia La Squadra Books | relic | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon / Carlos Sainz
+- Charles Leclerc / Lewis Hamilton
+- Esteban Ocon / Oliver Bearman
+- Fernando Alonso / Lance Stroll
+- George Russell / Kimi Antonelli
+- Lando Norris / Oscar Piastri
+- Liam Lawson / Arvid Lindblad
+- Max Verstappen / Isack Hadjar
+- Nico Hülkenberg / Gabriel Bortoleto
+- Pierre Gasly / Franco Colapinto
+- Sergio Perez / Valtteri Bottas
+## Reliquia La Squadra Dual Autograph Books | relic | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- Alex Albon / Carlos Sainz
+- Charles Leclerc / Lewis Hamilton
+- Esteban Ocon / Oliver Bearman
+- Fernando Alonso / Lance Stroll
+- George Russell / Kimi Antonelli
+- Lando Norris / Oscar Piastri
+- Liam Lawson / Arvid Lindblad
+- Max Verstappen / Isack Hadjar
+- Nico Hülkenberg / Gabriel Bortoleto
+- Pierre Gasly / Franco Colapinto
+- Sergio Perez / Valtteri Bottas
+## Reliquia Veterano Dual Autograph Books | relic | Blue /99; Green /75; Purple /50; Orange /25; Black /10; Red /5; Gold 1/1
+- David Coulthard / Mika Häkkinen
+- Gerhard Berger / Damon Hill
+- Kimi Räikkönen / Juan Pablo Montoya
+- Mark Webber / Jacques Villeneuve
+- Nigel Mansell / Alain Prost
