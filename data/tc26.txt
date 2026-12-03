@@ -1,0 +1,426 @@
+@base|Refractor;Checker Flag Refractor;B&W RayWave Refractor;Prism Refractor;Pink Refractor /250;Aqua Refractor /199;Blue Refractor /150;Blue Checker Flag Refractor /150;Blue Prism Refractor /150;Green Refractor /99;Green Checker Flag Refractor /99;Green RayWave /99;Green Prism Refractor /99;Purple Refractor /75;Purple Checker Flag Refractor /75;Purple RayWave /75;Purple Prism Refractor /75;Gold Refractor /50;Gold Checker Flag Refractor /50;Gold RayWave /50;Gold Prism Refractor /50;Orange Refractor /25;Orange Checker Flag Refractor /25;Orange RayWave /25;Orange Prism Refractor /25;Full Grid Refractor /22;Molten Mercury Refractor /15;Black Refractor /10;Black Checker Flag Refractor /10;Black RayWave /10;Black Prism Refractor /10;Red Refractor /5;Red Checker Flag Refractor /5;Red RayWave /5;Red Prism Refractor /5;Printing Plate 1/1;Superfractor 1/1
+# Chrome Autographs|auto|Molten Mercury Refractor;Aqua Refractor /199;Blue Refractor /150;Green Refractor /99;Purple Refractor /75;Gold Refractor /50;Gold Checker Flag Refractor /50;Orange Refractor /25;Orange Checker Flag Refractor /25;Orange RayWave Refractor /25;Black Refractor /10;Black Checker Flag Refractor /10;Black RayWave Refractor /10;Red Checker Flag Refractor /10;Red Refractor /5;Red RayWave Refractor /5;Superfractor 1/1
+CAC-AA Alex Albon|Williams
+CAC-AD Alexander Dunne|Rodin Motorsport
+CAC-AK Ayao Komatsu|Haas
+CAC-AL Arvid Lindblad|Racing Bulls
+CAC-AN Adrian Newey|Aston Martin
+CAC-AP Alain Prost|Legend
+CAC-APA Alisha Palmowski|Campos Racing
+CAC-APE Alan Permane|Racing Bulls
+CAC-AS Andrea Stella|McLaren
+CAC-CH Colton Herta|Hitech
+CAC-CL Charles Leclerc|Ferrari
+CAC-CS Carlos Sainz|Williams
+CAC-CSH Cian Shields|AIX Racing
+CAC-DB Dino Beganovic|DAMS
+CAC-DC David Coulthard|Legend
+CAC-DH Damon Hill|Legend
+CAC-ED Enzo Deligny|Van Amersfoort Racing
+CAC-EF Emerson Fittipaldi|AIX Racing
+CAC-EFE Emma Felbermayr|Rodin Motorsport
+CAC-EFI Emerson Fittipaldi|Legend
+CAC-EL Ella Lloyd|Rodin Motorsport
+CAC-EO Esteban Ocon|Haas
+CAC-FA Fernando Alonso|Aston Martin
+CAC-FBA Fernando Barrichello|AIX Racing
+CAC-FC Franco Colapinto|Alpine
+CAC-FM Fionn McLaughlin|Hitech
+CAC-FS Freddie Slater|Trident
+CAC-FV Frédéric Vasseur|Ferrari
+CAC-GB Gabriel Bortoleto|Audi
+CAC-GBE Gerhard Berger|Legend
+CAC-GF Giancarlo Fisichella|Legend
+CAC-GL Graeme Lowdon|Cadillac
+CAC-GM Gabriele Minì|MP Motorsport
+CAC-GR George Russell|Mercedes
+CAC-HY Hiyu Yamakoshi|Van Amersfoort Racing
+CAC-IH Isack Hadjar|Red Bull
+CAC-JA Jean Alesi|Legend
+CAC-JB John Bennett|Trident
+CAC-JD Joshua Dürksen|Invicta Racing
+CAC-JJ Jade Jacquet|ART Grand Prix
+CAC-JM Juan Pablo Montoya|Legend
+CAC-JN Jin Nakamura|Hitech
+CAC-JS Jody Scheckter|Legend
+CAC-JST Jackie Stewart|Legend
+CAC-JV Jacques Villeneuve|Legend
+CAC-JVO James Vowles|Williams
+CAC-KA Kimi Antonelli|Mercedes
+CAC-KC Kaylee Countryman|ART Grand Prix
+CAC-KL Kanato Le|ART Grand Prix
+CAC-KM Kush Maini|ART Grand Prix
+CAC-KR Kimi Räikkönen|Legend
+CAC-LH Lewis Hamilton|Ferrari
+CAC-LL Liam Lawson|Racing Bulls
+CAC-LM Laurent Mekies|Red Bull
+CAC-LN Lando Norris|McLaren
+CAC-LS Lance Stroll|Aston Martin
+CAC-LSH Louis Sharp|PREMA Racing
+CAC-LV Laurens van Hoepen|Trident
+CAC-MA Mario Andretti|Legend
+CAC-MB Mari Boya|PREMA Racing
+CAC-MBI Mattia Binotto|Audi
+CAC-MC Mattia Colnaghi|MP Motorsport
+CAC-MD Matteo de Palo|Trident
+CAC-MG Maciej Gładysz|ART Grand Prix
+CAC-MH Mika Häkkinen|Legend
+CAC-MP Mathilda Paatz|PREMA Racing
+CAC-MS Martinius Stenshorne|Rodin Motorsport
+CAC-MV Max Verstappen|Red Bull
+CAC-MW Mark Webber|Legend
+CAC-NB Nandhavud Bhirombhakdi|DAMS
+CAC-NG Nina Gademan|MP Motorsport
+CAC-NH Nico Hulkenberg|Audi
+CAC-NL Noel León|Campos Racing
+CAC-NM Nigel Mansell|Legend
+CAC-NT Nikola Tsolov|Campos Racing
+CAC-NV Nico Varrone|Van Amersfoort Racing
+CAC-OB Oliver Bearman|Haas
+CAC-OG Oliver Goethe|MP Motorsport
+CAC-OP Oscar Piastri|McLaren
+CAC-PC Pedro Clerot|Rodin Motorsport
+CAC-PG Pierre Gasly|Alpine
+CAC-PW Payton Westcott|PREMA Racing
+CAC-RB Roman Bilinski|DAMS
+CAC-RBA Rubens Barrichello|Legend
+CAC-RC Rafael Câmara|Invicta Racing
+CAC-RF Rafaela Ferreira|Campos Racing
+CAC-RM Ritomo Miyata|Hitech
+CAC-RP Riccardo Patrese|Legend
+CAC-RV Rafael Villagómez|Van Amersfoort Racing
+CAC-SM Sebastián Montoya|PREMA Racing
+CAC-SN Steve Nielsen|Alpine
+CAC-SP Sergio Perez|Cadillac
+CAC-TI Tasanapol Inthraphuvasak|ART Grand Prix
+CAC-TK Taito Kato|ART Grand Prix
+CAC-TN Théophile Naël|Campos Racing
+CAC-TT Tuukka Taponen|MP Motorsport
+CAC-TW Toto Wolff|Mercedes
+CAC-UU Ugo Ugochukwu|Campos Racing
+CAC-VB Valtteri Bottas|Cadillac
+CAC-YD Yevan David|AIX Racing
+# Vuelta 1 Autographs|auto|Purple Refractor /75;Gold Refractor /50;Orange Refractor /25;Black Refractor /10;Red Refractor /5;Superfractor 1/1
+VUE-AA Alex Albon|Williams
+VUE-AL Arvid Lindblad|Racing Bulls
+VUE-CS Carlos Sainz|Williams
+VUE-CL Charles Leclerc|Ferrari
+VUE-EO Esteban Ocon|Haas
+VUE-FA Fernando Alonso|Aston Martin
+VUE-FC Franco Colapinto|Alpine
+VUE-GB Gabriel Bortoleto|Audi
+VUE-GR George Russell|Mercedes
+VUE-IH Isack Hadjar|Red Bull
+VUE-KA Kimi Antonelli|Mercedes
+VUE-LS Lance Stroll|Aston Martin
+VUE-LN Lando Norris|McLaren
+VUE-LH Lewis Hamilton|Ferrari
+VUE-LL Liam Lawson|Racing Bulls
+VUE-MV Max Verstappen|Red Bull
+VUE-NH Nico Hulkenberg|Audi
+VUE-OB Oliver Bearman|Haas
+VUE-OP Oscar Piastri|McLaren
+VUE-PG Pierre Gasly|Alpine
+VUE-SP Sergio Perez|Cadillac
+VUE-VB Valtteri Bottas|Cadillac
+# F1 Debut Patch Autographs|auto|1/1
+DPA-AL Arvid Lindblad|Racing Bulls
+# Podium Triple Autographs|auto|Black Refractor /10;Red Refractor /5;Superfractor 1/1
+R1-NVR Australian GP: Norris, Verstappen, Russell|
+R2-PNR Chinese GP: Piastri, Norris, Russell|
+R3-VNP Japanese GP: Verstappen, Norris, Piastri|
+R4-PRN Bahrain GP: Piastri, Russell, Norris|
+R5-PVL Saudi Arabian GP: Piastri, Verstappen, Leclerc|
+R6-PNR Miami GP: Piastri, Norris, Russell|
+R7-VNP Emilia-Romagna GP: Verstappen, Norris, Piastri|
+R8-NLP Monaco GP: Norris, Leclerc, Piastri|
+R9-PNL Spanish GP: Piastri, Norris, Leclerc|
+R10-RVA Canadian GP: Russell, Verstappen, Antonelli|
+R11-NPL Austrian GP: Norris, Piastri, Leclerc|
+R12-NPH British GP: Norris, Piastri, Hulkenberg|
+R13-PNL Belgian GP: Piastri, Norris, Leclerc|
+R14-NPR Hungarian GP: Norris, Piastri, Russell|
+R15-PVH Dutch GP: Piastri, Verstappen, Hadjar|
+R16-VNP Italian GP: Verstappen, Norris, Piastri|
+R17-VRS Azerbaijan GP: Verstappen, Russell, Sainz|
+R18-RVN Singapore GP: Russell, Verstappen, Norris|
+R19-VNL United States GP: Verstappen, Norris, Leclerc|
+R20-NLV Mexico City GP: Norris, Leclerc, Verstappen|
+R21-NAV São Paulo GP: Norris, Antonelli, Verstappen|
+R22-VRA Las Vegas GP: Verstappen, Russell, Antonelli|
+R23-VPS Qatar GP: Verstappen, Piastri, Sainz|
+R24-VPN Abu Dhabi GP: Verstappen, Piastri, Norris|
+# Futuro Chrome Autographs|auto|Orange Refractor /25;Black Refractor /10;Red Refractor /5;Superfractor 1/1
+FUTA-1 Arvid Lindblad|Racing Bulls
+FUTA-2 Rafael Câmara|Invicta Racing
+FUTA-3 Ugo Ugochukwu|Campos Racing
+FUTA-4 Kaylee Countryman|ART Grand Prix
+# Austin to Mexico City|insert|Aqua Refractor /199;Blue Refractor /150;Green Refractor /99;Purple Refractor /75;Gold Refractor /50;Orange Refractor /25;Black Refractor /10;Red Refractor /5;Superfractor 1/1
+ATM-1 Lando Norris|McLaren
+ATM-2 Oscar Piastri|McLaren
+ATM-3 George Russell|Mercedes
+ATM-4 Kimi Antonelli|Mercedes
+ATM-5 Max Verstappen|Red Bull
+ATM-6 Isack Hadjar|Red Bull
+ATM-7 Charles Leclerc|Ferrari
+ATM-8 Lewis Hamilton|Ferrari
+ATM-9 Alex Albon|Williams
+ATM-10 Carlos Sainz|Williams
+ATM-11 Liam Lawson|Racing Bulls
+ATM-12 Arvid Lindblad|Racing Bulls
+ATM-13 Fernando Alonso|Aston Martin
+ATM-14 Lance Stroll|Aston Martin
+ATM-15 Oliver Bearman|Haas
+ATM-16 Esteban Ocon|Haas
+ATM-17 Nico Hulkenberg|Audi
+ATM-18 Gabriel Bortoleto|Audi
+ATM-19 Pierre Gasly|Alpine
+ATM-20 Franco Colapinto|Alpine
+ATM-21 Sergio Perez|Cadillac
+ATM-22 Valtteri Bottas|Cadillac
+# Dancing in the Rain|insert|Aqua Refractor /199;Blue Refractor /150;Green Refractor /99;Purple Refractor /75;Gold Refractor /50;Orange Refractor /25;Black Refractor /10;Red Refractor /5;Superfractor 1/1
+DITR-1 Lando Norris|McLaren
+DITR-2 Oscar Piastri|McLaren
+DITR-3 George Russell|Mercedes
+DITR-4 Kimi Antonelli|Mercedes
+DITR-5 Max Verstappen|Red Bull
+DITR-6 Isack Hadjar|Red Bull
+DITR-7 Charles Leclerc|Ferrari
+DITR-8 Lewis Hamilton|Ferrari
+DITR-9 Alex Albon|Williams
+DITR-10 Carlos Sainz|Williams
+DITR-11 Liam Lawson|Racing Bulls
+DITR-12 Arvid Lindblad|Racing Bulls
+DITR-13 Fernando Alonso|Aston Martin
+DITR-14 Lance Stroll|Aston Martin
+DITR-15 Oliver Bearman|Haas
+DITR-16 Esteban Ocon|Haas
+DITR-17 Nico Hulkenberg|Audi
+DITR-18 Gabriel Bortoleto|Audi
+DITR-19 Pierre Gasly|Alpine
+DITR-20 Franco Colapinto|Alpine
+DITR-21 Sergio Perez|Cadillac
+DITR-22 Valtteri Bottas|Cadillac
+# Helmet Collection|insert|Aqua Refractor /199;Blue Refractor /150;Green Refractor /99;Purple Refractor /75;Gold Refractor /50;Orange Refractor /25;Black Refractor /10;Red Refractor /5;Superfractor 1/1
+HC-1 Lando Norris|McLaren
+HC-2 Oscar Piastri|McLaren
+HC-3 George Russell|Mercedes
+HC-4 Kimi Antonelli|Mercedes
+HC-5 Max Verstappen|Red Bull
+HC-6 Isack Hadjar|Red Bull
+HC-7 Charles Leclerc|Ferrari
+HC-8 Lewis Hamilton|Ferrari
+HC-9 Alex Albon|Williams
+HC-10 Carlos Sainz|Williams
+HC-11 Liam Lawson|Racing Bulls
+HC-12 Arvid Lindblad|Racing Bulls
+HC-13 Fernando Alonso|Aston Martin
+HC-14 Lance Stroll|Aston Martin
+HC-15 Oliver Bearman|Haas
+HC-16 Esteban Ocon|Haas
+HC-17 Nico Hulkenberg|Audi
+HC-18 Gabriel Bortoleto|Audi
+HC-19 Pierre Gasly|Alpine
+HC-20 Franco Colapinto|Alpine
+HC-21 Sergio Perez|Cadillac
+HC-22 Valtteri Bottas|Cadillac
+# Speed Wheels|insert|Aqua Refractor /199;Blue Refractor /150;Green Refractor /99;Purple Refractor /75;Gold Refractor /50;Orange Refractor /25;Black Refractor /10;Red Refractor /5;Superfractor 1/1
+SW-1 Lando Norris|McLaren
+SW-2 Oscar Piastri|McLaren
+SW-3 George Russell|Mercedes
+SW-4 Kimi Antonelli|Mercedes
+SW-5 Max Verstappen|Red Bull
+SW-6 Isack Hadjar|Red Bull
+SW-7 Charles Leclerc|Ferrari
+SW-8 Lewis Hamilton|Ferrari
+SW-9 Alex Albon|Williams
+SW-10 Carlos Sainz|Williams
+SW-11 Liam Lawson|Racing Bulls
+SW-12 Arvid Lindblad|Racing Bulls
+SW-13 Fernando Alonso|Aston Martin
+SW-14 Lance Stroll|Aston Martin
+SW-15 Oliver Bearman|Haas
+SW-16 Esteban Ocon|Haas
+SW-17 Nico Hulkenberg|Audi
+SW-18 Gabriel Bortoleto|Audi
+SW-19 Pierre Gasly|Alpine
+SW-20 Franco Colapinto|Alpine
+SW-21 Sergio Perez|Cadillac
+SW-22 Valtteri Bottas|Cadillac
+# Home Straight|insert|Blue Checker Flag Refractor /150;Blue RayWave Refractor /150;Green Checker Flag Refractor /99;Green RayWave Refractor /99;Purple Checker Flag Refractor /75;Purple RayWave Refractor /75;Gold Checker Flag Refractor /50;Gold RayWave Refractor /50;Orange Checker Flag Refractor /25;Orange RayWave Refractor /25;Black Checker Flag Refractor /10;Black RayWave Refractor /10;Red Checker Flag Refractor /10;Red RayWave Refractor /10;Superfractor 1/1
+HS-1 Lando Norris|McLaren
+HS-2 Oscar Piastri|McLaren
+HS-3 George Russell|Mercedes
+HS-4 Kimi Antonelli|Mercedes
+HS-5 Max Verstappen|Red Bull
+HS-6 Isack Hadjar|Red Bull
+HS-7 Charles Leclerc|Ferrari
+HS-8 Lewis Hamilton|Ferrari
+HS-9 Alex Albon|Williams
+HS-10 Carlos Sainz|Williams
+HS-11 Liam Lawson|Racing Bulls
+HS-12 Arvid Lindblad|Racing Bulls
+HS-13 Fernando Alonso|Aston Martin
+HS-14 Lance Stroll|Aston Martin
+HS-15 Oliver Bearman|Haas
+HS-16 Esteban Ocon|Haas
+HS-17 Nico Hulkenberg|Audi
+HS-18 Gabriel Bortoleto|Audi
+HS-19 Pierre Gasly|Alpine
+HS-20 Franco Colapinto|Alpine
+HS-21 Sergio Perez|Cadillac
+HS-22 Valtteri Bottas|Cadillac
+HS-23 Kimi Räikkönen|Legend
+HS-24 Riccardo Patrese|Legend
+HS-25 David Coulthard|Legend
+# Suit Up|insert|Green Checker Flag Refractor /99;Green RayWave Refractor /99;Purple Checker Flag Refractor /75;Purple RayWave Refractor /75;Gold Checker Flag Refractor /50;Gold RayWave Refractor /50;Orange Checker Flag Refractor /25;Orange RayWave Refractor /25;Black Checker Flag Refractor /10;Black RayWave Refractor /10;Red Checker Flag Refractor /10;Red RayWave Refractor /10;Superfractor 1/1
+SU-1 Lando Norris|McLaren
+SU-2 Oscar Piastri|McLaren
+SU-3 George Russell|Mercedes
+SU-4 Kimi Antonelli|Mercedes
+SU-5 Max Verstappen|Red Bull
+SU-6 Isack Hadjar|Red Bull
+SU-7 Charles Leclerc|Ferrari
+SU-8 Lewis Hamilton|Ferrari
+SU-9 Alex Albon|Williams
+SU-10 Carlos Sainz|Williams
+SU-11 Liam Lawson|Racing Bulls
+SU-12 Arvid Lindblad|Racing Bulls
+SU-13 Fernando Alonso|Aston Martin
+SU-14 Lance Stroll|Aston Martin
+SU-15 Oliver Bearman|Haas
+SU-16 Esteban Ocon|Haas
+SU-17 Nico Hulkenberg|Audi
+SU-18 Gabriel Bortoleto|Audi
+SU-19 Pierre Gasly|Alpine
+SU-20 Franco Colapinto|Alpine
+SU-21 Sergio Perez|Cadillac
+SU-22 Valtteri Bottas|Cadillac
+SU-23 Ayrton Senna|Legend
+SU-24 Mika Häkkinen|Legend
+SU-25 Rubens Barrichello|Legend
+# Women of the Paddock|insert|Aqua Refractor /199;Blue Refractor /150;Green Refractor /99;Purple Refractor /75;Gold Refractor /50;Orange Refractor /25;Black Refractor /10;Red Refractor /5;Superfractor 1/1
+WOTP-1 Hannah Schmitz|Red Bull
+WOTP-2 Laura Müller|Haas
+WOTP-3 Susie Wolff|F1 Academy
+WOTP-4 Jessica Hawkins|Aston Martin
+WOTP-5 Jade Jacquet|ART Grand Prix
+WOTP-6 Jamie Chadwick|Williams
+WOTP-7 Mathilda Paatz|PREMA Racing
+WOTP-8 Lisa Billard|ART Grand Prix
+WOTP-9 Nina Gademan|MP Motorsport
+WOTP-10 Alba Larsen|MP Motorsport
+WOTP-11 Ella Lloyd|Rodin Motorsport
+# Chrome Anime|insert|Black Refractor /10;Red Refractor /5;Superfractor 1/1
+F1-1 Lando Norris|McLaren
+F1-2 Oscar Piastri|McLaren
+F1-3 George Russell|Mercedes
+F1-4 Kimi Antonelli|Mercedes
+F1-5 Carlos Sainz|Williams
+F1-6 Arvid Lindblad|Racing Bulls
+F1-7 Fernando Alonso|Aston Martin
+F1-8 Oliver Bearman|Haas
+F1-9 Franco Colapinto|Alpine
+# Genesis|insert|Black Refractor /10;Red Refractor /5;Superfractor 1/1
+GEN-1 Lando Norris|McLaren
+GEN-2 George Russell|Mercedes
+GEN-3 Max Verstappen|Red Bull
+GEN-4 Lewis Hamilton|Ferrari
+GEN-5 Carlos Sainz|Williams
+GEN-6 Arvid Lindblad|Racing Bulls
+GEN-7 Fernando Alonso|Aston Martin
+GEN-8 Oliver Bearman|Haas
+GEN-9 Gabriel Bortoleto|Audi
+GEN-10 Valtteri Bottas|Cadillac
+# Futuro|insert|Black Refractor /10;Red Refractor /5;Superfractor 1/1
+FUT-1 Arvid Lindblad|Racing Bulls
+FUT-2 Rafael Câmara|Invicta Racing
+FUT-3 Ugo Ugochukwu|Campos Racing
+FUT-4 Kaylee Countryman|ART Grand Prix
+# Abu Dhabi at Night|insert|Superfractor 1/1
+ABU-1 Lando Norris|McLaren
+ABU-2 Oscar Piastri|McLaren
+ABU-3 George Russell|Mercedes
+ABU-4 Kimi Antonelli|Mercedes
+ABU-5 Max Verstappen|Red Bull
+ABU-6 Isack Hadjar|Red Bull
+ABU-7 Charles Leclerc|Ferrari
+ABU-8 Lewis Hamilton|Ferrari
+ABU-9 Alex Albon|Williams
+ABU-10 Carlos Sainz|Williams
+ABU-11 Liam Lawson|Racing Bulls
+ABU-12 Arvid Lindblad|Racing Bulls
+ABU-13 Fernando Alonso|Aston Martin
+ABU-14 Lance Stroll|Aston Martin
+ABU-15 Oliver Bearman|Haas
+ABU-16 Esteban Ocon|Haas
+ABU-17 Nico Hulkenberg|Audi
+ABU-18 Gabriel Bortoleto|Audi
+ABU-19 Pierre Gasly|Alpine
+ABU-20 Franco Colapinto|Alpine
+ABU-21 Sergio Perez|Cadillac
+ABU-22 Valtteri Bottas|Cadillac
+# Helix|insert|Superfractor 1/1
+HLX-1 Lando Norris|McLaren
+HLX-2 Oscar Piastri|McLaren
+HLX-3 George Russell|Mercedes
+HLX-4 Kimi Antonelli|Mercedes
+HLX-5 Max Verstappen|Red Bull
+HLX-6 Isack Hadjar|Red Bull
+HLX-7 Charles Leclerc|Ferrari
+HLX-8 Lewis Hamilton|Ferrari
+HLX-9 Alex Albon|Williams
+HLX-10 Carlos Sainz|Williams
+HLX-11 Liam Lawson|Racing Bulls
+HLX-12 Arvid Lindblad|Racing Bulls
+HLX-13 Fernando Alonso|Aston Martin
+HLX-14 Lance Stroll|Aston Martin
+HLX-15 Oliver Bearman|Haas
+HLX-16 Esteban Ocon|Haas
+HLX-17 Nico Hulkenberg|Audi
+HLX-18 Gabriel Bortoleto|Audi
+HLX-19 Pierre Gasly|Alpine
+HLX-20 Franco Colapinto|Alpine
+HLX-21 Sergio Perez|Cadillac
+HLX-22 Valtteri Bottas|Cadillac
+# The Grid|insert|Superfractor 1/1
+TG-1 Lando Norris|McLaren
+TG-2 Oscar Piastri|McLaren
+TG-3 George Russell|Mercedes
+TG-4 Kimi Antonelli|Mercedes
+TG-5 Max Verstappen|Red Bull
+TG-6 Isack Hadjar|Red Bull
+TG-7 Charles Leclerc|Ferrari
+TG-8 Lewis Hamilton|Ferrari
+TG-9 Alex Albon|Williams
+TG-10 Carlos Sainz|Williams
+TG-11 Liam Lawson|Racing Bulls
+TG-12 Arvid Lindblad|Racing Bulls
+TG-13 Fernando Alonso|Aston Martin
+TG-14 Oliver Bearman|Haas
+TG-15 Gabriel Bortoleto|Audi
+TG-16 Pierre Gasly|Alpine
+TG-17 Franco Colapinto|Alpine
+TG-18 Sergio Perez|Cadillac
+TG-19 Valtteri Bottas|Cadillac
+# Helmet Collection Image Variations|sp|Superfractor 1/1
+HCV-1 Lando Norris|McLaren
+HCV-2 Oscar Piastri|McLaren
+HCV-4 Kimi Antonelli|Mercedes
+HCV-5 Max Verstappen|Red Bull
+HCV-6 Isack Hadjar|Red Bull
+HCV-7 Charles Leclerc|Ferrari
+HCV-8 Lewis Hamilton|Ferrari
+HCV-9 Alex Albon|Williams
+HCV-10 Carlos Sainz|Williams
+HCV-16 Esteban Ocon|Haas
+# Art du Grand Prix|insert|
+ADGP-ER Emilia-Romagna Grand Prix 2025|
+ADGP-JP Japanese Grand Prix 2025|
+ADGP-LV Las Vegas Grand Prix 2025|
+ADGP-SS British Grand Prix 2025|
+ADGP-US United States Grand Prix 2025|
+# The Grail|insert|
+G-1 Lando Norris|McLaren
+G-4 Max Verstappen|Red Bull
+G-7 Oscar Piastri|McLaren

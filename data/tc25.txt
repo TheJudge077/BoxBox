@@ -1,0 +1,467 @@
+@base|Refractor;Checker Flag;B&W RayWave Refractor;B&W Lazer Refractor;Teal Refractor /299;Pink Refractor /250;Pink Checker Flag /250;Pink RayWave /250;Aqua Refractor /199;Aqua Checker Flag /199;Aqua RayWave /199;Blue Refractor /150;Blue RayWave /150;Blue Checker Flag /150;Forest Green RayWave /140;Green Refractor /99;Green RayWave /99;Green Checker Flag /99;F1 75th Anniversary Refractor /75;Gold Refractor /50;Gold RayWave /50;Gold Checker Flag /50;Orange Refractor /25;Orange RayWave /25;Orange Checker Flag /25;Black Refractor /10;Black Checker Flag /10;Black RayWave /10;Red Refractor /5;Red Checker Flag /5;Red RayWave /5;Printing Plate;Superfractor /1
+# Driver Image Variations|sp|
+IV-2 Yuki Tsunoda
+IV-4 Lewis Hamilton
+IV-5 Lando Norris
+IV-8 Kimi Antonelli
+IV-9 Fernando Alonso
+IV-12 Isack Hadjar
+IV-14 Oliver Bearman
+IV-15 Franco Colapinto
+IV-18 Carlos Sainz
+IV-20 Gabriel Bortoleto
+# Chrome Autographs|auto|RayWave Refractor;Green Refractor;F1 75th Anniversary Refractor;Gold Refractor;Orange Refractor;Orange RayWave;Black Refractor;Black RayWave;Red Refractor;Red RayWave;Superfractor
+CAC-VER Max Verstappen
+CAC-TSU Yuki Tsunoda
+CAC-HAM Lewis Hamilton
+CAC-NOR Lando Norris
+CAC-PIA Oscar Piastri
+CAC-RUS George Russell
+CAC-ANT Kimi Antonelli
+CAC-ALO Fernando Alonso
+CAC-STR Lance Stroll
+CAC-LAW Liam Lawson
+CAC-HAD Isack Hadjar
+CAC-OCO Esteban Ocon
+CAC-BEA Oliver Bearman
+CAC-COL Franco Colapinto
+CAC-GAS Pierre Gasly
+CAC-ALB Alex Albon
+CAC-SAI Carlos Sainz
+CAC-HUL Nico Hulkenberg
+CAC-BOR Gabriel Bortoleto
+CAC-FOR Leonardo Fornaroli
+CAC-STA Roman Staněk
+CAC-LIN Arvid Lindblad
+CAC-MAR Josep María Martí
+CAC-VERS Richard Verschoor
+CAC-GOE Oliver Goethe
+CAC-BEG Dino Beganovic
+CAC-BRO Luke Browning
+CAC-MIN Gabriele Minì
+CAC-MON Sebastián Montoya
+CAC-CRA Jak Crawford
+CAC-MAI Kush Maini
+CAC-MIY Ritomo Miyata
+CAC-MART Victor Martins
+CAC-DUN Alexander Dunne
+CAC-COR Amaury Cordeel
+CAC-DUR Joshua Dürksen
+CAC-SHI Cian Shields
+CAC-EST Max Esterson
+CAC-MEG Sami Meguetounif
+CAC-BEN John Bennett
+CAC-VIL Rafael Villagómez
+CAC-BAD Brando Badoer
+CAC-UGO Ugo Ugochukwu
+CAC-STRO Noah Strømsted
+CAC-CAM Rafael Câmara
+CAC-DEL Bruno del Pino
+CAC-GIU Alessandro Giusti
+CAC-XIE Gerrard Xie
+CAC-NAE Théophile Naël
+CAC-DOM Ivan Domingues
+CAC-WHA James Wharton
+CAC-TAP Tuukka Taponen
+CAC-SAG Javier Sagrera
+CAC-MARI Nicola Marinangeli
+CAC-SHA Louis Sharp
+CAC-BIL Roman Bilinski
+CAC-LAC Nicola Lacorte
+CAC-HOR Christian Horner
+CAC-VAS Frédéric Vasseur
+CAC-STE Andrea Stella
+CAC-WOL Toto Wolff
+CAC-COW Andy Cowell
+CAC-MEK Laurent Mekies
+CAC-KOM Ayao Komatsu
+CAC-VOW James Vowles
+CAC-WHE Jonathan Wheatley
+# 1975 Speed Wheel Signatures|auto|Orange Refractor;Red Refractor;Superfractor
+75A-1 Max Verstappen
+75A-3 Oscar Piastri
+75A-4 George Russell
+75A-5 Lance Stroll
+75A-6 Liam Lawson
+75A-7 Esteban Ocon
+75A-8 Pierre Gasly
+# Futro Chrome Autographs|auto|Orange Refractor;Red Refractor;Superfractor
+FUT-LAW Liam Lawson
+FUT-ANT Kimi Antonelli
+FUT-HAD Isack Hadjar
+FUT-BEA Oliver Bearman
+FUT-COL Franco Colapinto
+FUT-BOR Gabriel Bortoleto
+FUT-CRA Jak Crawford
+FUT-VER Richard Verschoor
+FUT-FOR Leonardo Fornaroli
+FUT-DUR Joshua Dürksen
+# Circuit Masters Signatures|auto|F1 75th Anniversary;Orange Refractor;Red Refractor;Superfractor
+CMS-HIL Damon Hill
+CMS-FIT Emerson Fittipaldi
+CMS-BER Gerhard Berger
+CMS-STE Jackie Stewart
+CMS-MON Juan Pablo Montoya
+CMS-RAI Kimi Räikkönen
+CMS-MAN Nigel Mansell
+CMS-MH Mika Häkkinen
+CMS-MA Mario Andretti
+CMS-PRO Alain Prost
+# Diamond 75th Anniversary Autographs|auto|Superfractor
+D75A-VER Max Verstappen
+D75A-TSU Yuki Tsunoda
+D75A-PIA Oscar Piastri
+D75A-RUS George Russell
+D75A-KIM Kimi Antonelli
+D75A-ALO Fernando Alonso
+D75A-STR Lance Stroll
+D75A-LAW Liam Lawson
+D75A-HAD Isack Hadjar
+D75A-OCO Esteban Ocon
+D75A-BEA Oliver Bearman
+D75A-COL Franco Colapinto
+D75A-GAS Pierre Gasly
+D75A-ALB Alex Albon
+D75A-SAI Carlos Sainz
+D75A-HUL Nico Hulkenberg
+D75A-BOR Gabriel Bortoleto
+D75A-STE Jackie Stewart
+D75A-COU David Coulthard
+D75A-RAI Kimi Räikkönen
+D75A-BER Gerhard Berger
+D75A-HAK Mika Häkkinen
+D75A-HAM Lewis Hamilton
+# On-Card Autographs|auto|Red Refractor;Superfractor
+OC-HAM Lewis Hamilton
+# F1 Debut Patch Autographs|auto|
+DP-20 Gabriel Bortoleto
+DP-12 Isack Hadjar
+# F1 Diamond Anniversary Relics|relic|
+DR-1 Max Verstappen
+DR-2 Yuki Tsunoda
+DR-3 Charles Leclerc
+DR-4 Lewis Hamilton
+DR-5 Lando Norris
+DR-6 Oscar Piastri
+DR-7 George Russell
+DR-8 Kimi Antonelli
+DR-9 Fernando Alonso
+DR-10 Lance Stroll
+DR-11 Liam Lawson
+DR-12 Isack Hadjar
+DR-13 Esteban Ocon
+DR-14 Oliver Bearman
+DR-15 Franco Colapinto
+DR-16 Pierre Gasly
+DR-17 Alex Albon
+DR-18 Carlos Sainz
+DR-19 Nico Hulkenberg
+DR-20 Gabriel Bortoleto
+# F2 Diamond Anniversary Relics|relic|
+DR-21 Leonardo Fornaroli
+DR-22 Roman Staněk
+DR-23 Arvid Lindblad
+DR-24 Josep María Martí
+DR-25 Richard Verschoor
+DR-26 Oliver Goethe
+DR-27 Dino Beganovic
+DR-28 Luke Browning
+DR-29 Gabriele Minì
+DR-30 Sebastián Montoya
+DR-31 Jak Crawford
+DR-32 Kush Maini
+DR-33 Ritomo Miyata
+DR-34 Victor Martins
+DR-35 Alexander Dunne
+DR-36 Amaury Cordeel
+DR-37 Joshua Dürksen
+DR-38 Cian Shields
+DR-39 Max Esterson
+DR-40 Sami Meguetounif
+DR-41 John Bennett
+DR-42 Rafael Villagómez
+# F3 Diamond Anniversary Relics|relic|
+DR-43 Noel León
+DR-44 Brando Badoer
+DR-45 Ugo Ugochukwu
+DR-46 Noah Strømsted
+DR-47 Rafael Câmara
+DR-48 Charlie Wurz
+DR-49 Tim Tramnitz
+DR-50 Bruno del Pino
+DR-51 Alessandro Giusti
+DR-52 Nikola Tsolov
+DR-53 Tasanapol Inthraphuvasak
+DR-54 Mari Boya
+DR-55 Joshua Dufek
+DR-56 Gerrard Xie
+DR-57 Martinius Stenshorne
+DR-58 Théophile Naël
+DR-59 Ivan Domingues
+DR-60 Santiago Ramos
+DR-61 James Wharton
+DR-62 Tuukka Taponen
+DR-63 Laurens van Hoepen
+DR-64 Javier Sagrera
+DR-65 Nicola Marinangeli
+DR-66 Nikita Bedrin
+DR-67 Callum Voisin
+DR-68 Louis Sharp
+DR-69 Roman Bilinski
+DR-70 Matías Zagazeta
+DR-71 Nicola Lacorte
+DR-72 Christian Ho
+# 1975 Speed Wheels|insert|Aqua Refractor;Blue Refractor;Green Refractor;F1 75th Anniversary Refractor;Gold Refractor;Orange Refractor;Black Refractor;Red Refractor;Superfractor
+75-RBR Yuki Tsunoda
+75-SF Charles Leclerc
+75-MCL Lando Norris
+75-MAMG George Russell
+75-AM Lance Stroll
+75-VCARB Isack Hadjar
+75-HF1 Esteban Ocon
+75-ALP Pierre Gasly
+75-WR Carlos Sainz
+75-KICK Gabriel Bortoleto
+# Ace Of Trades|insert|Aqua Refractor;Blue Refractor;Green Refractor;F1 75th Anniversary Refractor;Gold Refractor;Orange Refractor;Black Refractor;Red Refractor;Superfractor
+SCA-1 George Russell
+SCA-2 Charles Leclerc
+SCA-3 Max Verstappen
+SCA-4 Lando Norris
+SCA-5 Liam Lawson
+SCA-6 Fernando Alonso
+SCA-7 Carlos Sainz
+SCA-8 Esteban Ocon
+SCA-9 Pierre Gasly
+SCA-10 Nico Hulkenberg
+# Speed Demons|insert|Aqua Refractor;Blue Refractor;Green Refractor;F1 75th Anniversary Refractor;Gold Refractor;Orange Refractor;Black Refractor;Red Refractor;Superfractor
+SD-1 Kimi Antonelli
+SD-2 Lewis Hamilton
+SD-3 Yuki Tsunoda
+SD-4 Oscar Piastri
+SD-5 Isack Hadjar
+SD-6 Lance Stroll
+SD-7 Alex Albon
+SD-8 Oliver Bearman
+SD-9 Franco Colapinto
+SD-10 Gabriel Bortoleto
+SD-11 Kimi Räikkönen
+# Helmet Collection|insert|Aqua Refractor;Blue Refractor;Green Refractor;F1 75th Anniversary Refractor;Gold Refractor;Orange Refractor;Black Refractor;Red Refractor;Superfractor
+HC-1 Kimi Antonelli
+HC-2 Lewis Hamilton
+HC-3 Yuki Tsunoda
+HC-4 Lando Norris
+HC-5 Isack Hadjar
+HC-6 Fernando Alonso
+HC-7 Carlos Sainz
+HC-8 Oliver Bearman
+HC-9 Franco Colapinto
+HC-10 Gabriel Bortoleto
+# Floor It|insert|Aqua Refractor;Blue Refractor;Green Refractor;F1 75th Anniversary Refractor;Gold Refractor;Orange Refractor;Black Refractor;Red Refractor;Superfractor
+FI-1 Alain Prost
+FI-2 Damon Hill
+FI-3 Gerhard Berger
+FI-4 Jackie Stewart
+FI-5 James Hunt
+FI-6 Kimi Räikkönen
+FI-7 Michael Schumacher
+FI-8 Mika Häkkinen
+FI-9 Nigel Mansell
+FI-10 Ayrton Senna
+# Top Speed|insert|Blue Refractor;Green Refractor;Gold Refractor;Orange Refractor;Black Refractor;Red Refractor;Superfractor
+TS-1 Max Verstappen
+TS-2 Lewis Hamilton
+TS-3 Oscar Piastri
+TS-4 Kimi Antonelli
+TS-5 Fernando Alonso
+TS-6 Liam Lawson
+TS-7 Oliver Bearman
+TS-8 Pierre Gasly
+TS-9 Alex Albon
+TS-10 Nico Hulkenberg
+# Diamond 75th Anniversary|insert|Night Vision Mini-Diamond F1 Refractor;Purple Mini Diamond Refractor;Blue Mini Diamond Refractor;Green Mini Diamond Refractor;Gold Mini Diamond Refractor;Orange Mini Diamond Refractor;Red Mini Diamond Refractor;Superfractor
+D75-1 Max Verstappen
+D75-2 Yuki Tsunoda
+D75-3 Charles Leclerc
+D75-4 Lewis Hamilton
+D75-5 Lando Norris
+D75-6 Oscar Piastri
+D75-7 George Russell
+D75-8 Kimi Antonelli
+D75-9 Fernando Alonso
+D75-10 Lance Stroll
+D75-11 Liam Lawson
+D75-12 Isack Hadjar
+D75-13 Esteban Ocon
+D75-14 Oliver Bearman
+D75-15 Franco Colapinto
+D75-16 Pierre Gasly
+D75-17 Alex Albon
+D75-18 Carlos Sainz
+D75-19 Nico Hulkenberg
+D75-20 Gabriel Bortoleto
+D75-21 Max Verstappen
+D75-22 Yuki Tsunoda
+D75-23 Charles Leclerc
+D75-24 Lewis Hamilton
+D75-25 Lando Norris
+D75-26 Oscar Piastri
+D75-27 George Russell
+D75-28 Kimi Antonelli
+D75-29 Fernando Alonso
+D75-30 Lance Stroll
+D75-31 Liam Lawson
+D75-32 Isack Hadjar
+D75-33 Esteban Ocon
+D75-34 Oliver Bearman
+D75-35 Franco Colapinto
+D75-36 Pierre Gasly
+D75-37 Alex Albon
+D75-38 Carlos Sainz
+D75-39 Nico Hulkenberg
+D75-40 Gabriel Bortoleto
+D75-41 Alain Prost
+D75-42 Emerson Fittipaldi
+D75-43 Jackie Stewart
+D75-44 James Hunt
+D75-45 Juan Pablo Montoya
+D75-46 Kimi Räikkönen
+D75-47 Michael Schumacher
+D75-48 Mika Häkkinen
+D75-49 Nigel Mansell
+D75-50 Ayrton Senna
+# F1 75th Anniversary Logo|insert|Black Refractor;Red Refractor;Superfractor
+LOGO-1 Max Verstappen
+LOGO-2 Oracle Red Bull Racing
+LOGO-3 Yuki Tsunoda
+LOGO-4 Charles Leclerc
+LOGO-5 Scuderia Ferrari HP
+LOGO-6 Lewis Hamilton
+LOGO-7 Lando Norris
+LOGO-8 McLaren Formula 1 Team
+LOGO-9 Oscar Piastri
+LOGO-10 George Russell
+LOGO-11 Mercedes-AMG PETRONAS Formula One Team
+LOGO-12 Kimi Antonelli
+LOGO-13 Fernando Alonso
+LOGO-14 Aston Martin Aramco Formula One Team
+LOGO-15 Lance Stroll
+LOGO-16 Liam Lawson
+LOGO-17 Visa Cash App Racing Bulls
+LOGO-18 Isack Hadjar
+LOGO-19 Esteban Ocon
+LOGO-20 MoneyGram Haas F1 Team
+LOGO-21 Oliver Bearman
+LOGO-22 Franco Colapinto
+LOGO-23 BWT Alpine Formula One Team
+LOGO-24 Pierre Gasly
+LOGO-25 Alex Albon
+LOGO-26 Atlassian Williams Racing
+LOGO-27 Carlos Sainz
+LOGO-28 Nico Hulkenberg
+LOGO-29 Stake F1 Team KICK Sauber
+LOGO-30 Gabriel Bortoleto
+# Futro|insert|Superfractor
+FUT-1 Liam Lawson
+FUT-2 Kimi Antonelli
+FUT-3 Oliver Bearman
+FUT-4 Gabriel Bortoleto
+FUT-5 Franco Colapinto
+# The Chain|insert|Superfractor
+CH-1 Max Verstappen
+CH-2 Charles Leclerc
+CH-3 Oscar Piastri
+CH-4 George Russell
+CH-5 Lance Stroll
+CH-6 Liam Lawson
+CH-7 Esteban Ocon
+CH-8 Pierre Gasly
+CH-9 Alex Albon
+CH-10 Nico Hulkenberg
+# Neon Nations|insert|Superfractor
+NN-1 Max Verstappen
+NN-2 Charles Leclerc
+NN-3 Oscar Piastri
+NN-4 Kimi Antonelli
+NN-5 Fernando Alonso
+NN-6 Isack Hadjar
+NN-7 Oliver Bearman
+NN-8 Nico Hulkenberg
+NN-9 Alex Albon
+# The Grid|insert|Superfractor
+TG-1 Yuki Tsunoda
+TG-2 Kimi Antonelli
+TG-3 Lando Norris
+TG-4 Lewis Hamilton
+TG-5 Lance Stroll
+TG-6 Isack Hadjar
+TG-7 Oliver Bearman
+TG-8 Gabriel Bortoleto
+TG-9 Carlos Sainz
+TG-10 Franco Colapinto
+# Ultrasonic|insert|Superfractor
+US-1 Yuki Tsunoda
+US-2 George Russell
+US-3 Lando Norris
+US-4 Lewis Hamilton
+US-5 Fernando Alonso
+US-6 Liam Lawson
+US-7 Esteban Ocon
+US-8 Pierre Gasly
+US-9 Nico Hulkenberg
+US-10 Alex Albon
+US-11 Emerson Fittipaldi
+US-12 Kimi Räikkönen
+US-13 Damon Hill
+US-14 Gerhard Berger
+# Helix|insert|
+HLX-1 Max Verstappen
+HLX-2 Yuki Tsunoda
+HLX-3 Charles Leclerc
+HLX-4 Lewis Hamilton
+HLX-5 Lando Norris
+HLX-6 Oscar Piastri
+HLX-7 George Russell
+HLX-8 Kimi Antonelli
+HLX-9 Fernando Alonso
+HLX-10 Lance Stroll
+HLX-11 Liam Lawson
+HLX-12 Isack Hadjar
+HLX-13 Esteban Ocon
+HLX-14 Oliver Bearman
+HLX-15 Franco Colapinto
+HLX-16 Pierre Gasly
+HLX-17 Alex Albon
+HLX-18 Carlos Sainz
+HLX-19 Nico Hulkenberg
+HLX-20 Gabriel Bortoleto
+# F1 Chrome Diamond Drivers|insert|
+F175-1 Canadian Tribute Collector’s Edition
+F175-2 British Grand Prix 2024
+F175-3 Japanese Grand Prix 2024
+F175-4 Miami Grand Prix 2024
+F175-5 Brazilian Tribute Collector’s Edition
+F175-6 Chinese Grand Prix 2024
+F175-7 American Tribute Collector’s Edition
+F175-8 United States Grand Prix 2024
+F175-9 Las Vegas Grand Prix 2024
+# Four & More|insert|
+4N-1 Max Verstappen
+4N-2 Lewis Hamilton
+4N-3 Alain Prost
+4N-4 Michael Schumacher
+# Vegas At Night|insert|
+VGS-1 Oliver Bearman
+VGS-2 Lewis Hamilton
+VGS-3 Kimi Antonelli
+VGS-4 Max Verstappen
+VGS-5 Lando Norris
+# The Grail|insert|
+Grail-1 Max Verstappen
+Grail-2 Max Verstappen
+Grail-3 Max Verstappen
+Grail-4 Lando Norris
+Grail-5 Lando Norris
+Grail-6 Lando Norris
+Grail-7 Charles Leclerc
+Grail-8 Charles Leclerc
+Grail-9 Charles Leclerc
